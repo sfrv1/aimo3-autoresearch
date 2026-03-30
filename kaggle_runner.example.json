@@ -1,0 +1,8 @@
+{
+  "kernel_ref": "vsafronov/replace-with-your-kaggle-notebook-slug",
+  "notebook_path": "aimo-3-autoresearch.ipynb",
+  "results_dir": "results",
+  "accelerator": "NvidiaH100",
+  "poll_interval_seconds": 30,
+  "run_timeout_seconds": 21600
+}
