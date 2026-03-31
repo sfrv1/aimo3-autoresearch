@@ -1,76 +1,841 @@
-[{"stream_name":"stderr","time":5.886302591,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
-,{"stream_name":"stderr","time":5.886383835,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
-,{"stream_name":"stderr","time":5.886392688,"data":"0.00s - to python to disable frozen modules.\n"}
-,{"stream_name":"stderr","time":5.886396657,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
-,{"stream_name":"stderr","time":6.451857263,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
-,{"stream_name":"stderr","time":6.451887031,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
-,{"stream_name":"stderr","time":6.451893442,"data":"0.00s - to python to disable frozen modules.\n"}
-,{"stream_name":"stderr","time":6.45189662,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
-,{"stream_name":"stdout","time":8.757891539,"data":"Found existing installation: keras 3.10.0\r\n"}
-,{"stream_name":"stdout","time":8.859031882,"data":"Uninstalling keras-3.10.0:\r\n"}
-,{"stream_name":"stdout","time":9.314621908,"data":"  Successfully uninstalled keras-3.10.0\r\n"}
-,{"stream_name":"stdout","time":9.517264028,"data":"Found existing installation: matplotlib 3.10.0\r\n"}
-,{"stream_name":"stdout","time":9.517292072,"data":"Uninstalling matplotlib-3.10.0:\r\n"}
-,{"stream_name":"stdout","time":21.096659923,"data":"  Successfully uninstalled matplotlib-3.10.0\r\n"}
-,{"stream_name":"stdout","time":21.703684946,"data":"Found existing installation: scikit-learn 1.6.1\r\n"}
-,{"stream_name":"stdout","time":21.754586129,"data":"Uninstalling scikit-learn-1.6.1:\r\n"}
-,{"stream_name":"stdout","time":22.564666493,"data":"  Successfully uninstalled scikit-learn-1.6.1\r\n"}
-,{"stream_name":"stdout","time":22.868778646,"data":"Found existing installation: tensorflow 2.19.0\r\n"}
-,{"stream_name":"stdout","time":23.576487891,"data":"Uninstalling tensorflow-2.19.0:\r\n"}
-,{"stream_name":"stdout","time":41.092692347,"data":"  Successfully uninstalled tensorflow-2.19.0\r\n"}
-,{"stream_name":"stdout","time":41.992368357,"data":"Note: you may need to restart the kernel to use updated packages.\n"}
-,{"stream_name":"stderr","time":42.063548532,"data":"tar (child): /kaggle/input/notebooks/andreasbis/aimo-3-utils/wheels.tar.gz: Cannot open: No such file or directory\n"}
-,{"stream_name":"stderr","time":42.06357703,"data":"tar (child): Error is not recoverable: exiting now\n"}
-,{"stream_name":"stderr","time":42.0635833,"data":"tar: Child returned status 2\n"}
-,{"stream_name":"stderr","time":42.06358894,"data":"tar: Error is not recoverable: exiting now\n"}
-,{"stream_name":"stderr","time":42.072084988,"data":"tar (child): /kaggle/input/notebooks/andreasbis/aimo-3-utils/wheels.tar.gz: Cannot open: No such file or directory\n"}
-,{"stream_name":"stderr","time":42.072109836,"data":"tar (child): Error is not recoverable: exiting now\n"}
-,{"stream_name":"stderr","time":42.072115874,"data":"tar: Child returned status 2\n"}
-,{"stream_name":"stderr","time":42.07212146,"data":"tar: Error is not recoverable: exiting now\n"}
-,{"stream_name":"stderr","time":42.072128603,"data":"\n"}
-,{"stream_name":"stderr","time":42.072132519,"data":"tar (child): /kaggle/input/notebooks/andreasbis/aimo-3-utils/wheels.tar.gz: Cannot open: No such file or directory\n"}
-,{"stream_name":"stderr","time":42.072135891,"data":"tar (child): Error is not recoverable: exiting now\n"}
-,{"stream_name":"stderr","time":42.072140376,"data":"tar: Child returned status 2\n"}
-,{"stream_name":"stderr","time":42.072158987,"data":"tar: Error is not recoverable: exiting now\n"}
-,{"stream_name":"stderr","time":42.407182682,"data":"Traceback (most recent call last):\n"}
-,{"stream_name":"stderr","time":42.407209633,"data":"  File \"\u003cstring\u003e\", line 1, in \u003cmodule\u003e\n"}
-,{"stream_name":"stderr","time":42.407215748,"data":"  File \"/usr/local/lib/python3.12/dist-packages/papermill/execute.py\", line 131, in execute_notebook\n"}
-,{"stream_name":"stderr","time":42.407242326,"data":"    raise_for_execution_errors(nb, output_path)\n"}
-,{"stream_name":"stderr","time":42.40732458,"data":"  File \"/usr/local/lib/python3.12/dist-packages/papermill/execute.py\", line 251, in raise_for_execution_errors\n"}
-,{"stream_name":"stderr","time":42.407545419,"data":"    raise error\n"}
-,{"stream_name":"stderr","time":42.407673641,"data":"papermill.exceptions.PapermillExecutionError: \n"}
-,{"stream_name":"stderr","time":42.407681198,"data":"---------------------------------------------------------------------------\n"}
-,{"stream_name":"stderr","time":42.40768506,"data":"Exception encountered at \"In [5]\":\n"}
-,{"stream_name":"stderr","time":42.407695083,"data":"---------------------------------------------------------------------------\n"}
-,{"stream_name":"stderr","time":42.407698804,"data":"CalledProcessError                        Traceback (most recent call last)\n"}
-,{"stream_name":"stderr","time":42.407712898,"data":"/tmp/ipykernel_24/2293027132.py in \u003ccell line: 0\u003e()\n"}
-,{"stream_name":"stderr","time":42.407715809,"data":"----\u003e 1 set_env(\n"}
-,{"stream_name":"stderr","time":42.407718264,"data":"      2     input_archive= '/kaggle/input/notebooks/andreasbis/aimo-3-utils/wheels.tar.gz', # '/kaggle/input/notebooks/elinaakhundzhanova/aimo-3-utils-my/wheels.tar.gz',\n"}
-,{"stream_name":"stderr","time":42.407721036,"data":"      3     temp_dir='/kaggle/tmp/setup'\n"}
-,{"stream_name":"stderr","time":42.407723396,"data":"      4 )\n"}
-,{"stream_name":"stderr","time":42.407725646,"data":"\n"}
-,{"stream_name":"stderr","time":42.407727852,"data":"/tmp/ipykernel_24/2552686198.py in set_env(input_archive, temp_dir)\n"}
-,{"stream_name":"stderr","time":42.407730302,"data":"      4         os.makedirs(temp_dir, exist_ok=True)\n"}
-,{"stream_name":"stderr","time":42.407733223,"data":"      5 \n"}
-,{"stream_name":"stderr","time":42.407738153,"data":"----\u003e 6         subprocess.run(['tar', '-xzf', input_archive, '-C', temp_dir], check=True)\n"}
-,{"stream_name":"stderr","time":42.407741894,"data":"      7 \n"}
-,{"stream_name":"stderr","time":42.407746029,"data":"      8     subprocess.run([\n"}
-,{"stream_name":"stderr","time":42.407749874,"data":"\n"}
-,{"stream_name":"stderr","time":42.407753823,"data":"/usr/lib/python3.12/subprocess.py in run(input, capture_output, timeout, check, *popenargs, **kwargs)\n"}
-,{"stream_name":"stderr","time":42.407757674,"data":"    569         retcode = process.poll()\n"}
-,{"stream_name":"stderr","time":42.407761828,"data":"    570         if check and retcode:\n"}
-,{"stream_name":"stderr","time":42.407765605,"data":"--\u003e 571             raise CalledProcessError(retcode, process.args,\n"}
-,{"stream_name":"stderr","time":42.407769258,"data":"    572                                      output=stdout, stderr=stderr)\n"}
-,{"stream_name":"stderr","time":42.407772795,"data":"    573     return CompletedProcess(process.args, retcode, stdout, stderr)\n"}
-,{"stream_name":"stderr","time":42.407776379,"data":"\n"}
-,{"stream_name":"stderr","time":42.407779725,"data":"CalledProcessError: Command '['tar', '-xzf', '/kaggle/input/notebooks/andreasbis/aimo-3-utils/wheels.tar.gz', '-C', '/kaggle/tmp/setup']' returned non-zero exit status 2.\n"}
-,{"stream_name":"stderr","time":42.407793475,"data":"\n"}
-,{"stream_name":"stderr","time":44.463020776,"data":"/usr/local/lib/python3.12/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
-,{"stream_name":"stderr","time":44.463050127,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
-,{"stream_name":"stderr","time":44.598908823,"data":"/usr/local/lib/python3.12/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
-,{"stream_name":"stderr","time":44.598935844,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
-,{"stream_name":"stderr","time":45.162220084,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
-,{"stream_name":"stderr","time":45.462819831,"data":"[NbConvertApp] Writing 97915 bytes to __notebook__.ipynb\n"}
-,{"stream_name":"stderr","time":47.726464777,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
-,{"stream_name":"stderr","time":48.675611948,"data":"[NbConvertApp] Writing 487099 bytes to __results__.html\n"}
+[{"stream_name":"stderr","time":8.400203346,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.400241485,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.400244086,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.400245579,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.979581601,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.979604549,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.979606786,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.979608624,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":11.824609013,"data":"Found existing installation: keras 3.10.0\r\n"}
+,{"stream_name":"stdout","time":12.026038763,"data":"Uninstalling keras-3.10.0:\r\n"}
+,{"stream_name":"stdout","time":12.679576639,"data":"  Successfully uninstalled keras-3.10.0\r\n"}
+,{"stream_name":"stdout","time":12.830577135,"data":"Found existing installation: matplotlib 3.10.0\r\n"}
+,{"stream_name":"stdout","time":12.880884827,"data":"Uninstalling matplotlib-3.10.0:\r\n"}
+,{"stream_name":"stdout","time":41.755055819,"data":"  Successfully uninstalled matplotlib-3.10.0\r\n"}
+,{"stream_name":"stdout","time":42.457524042,"data":"Found existing installation: scikit-learn 1.6.1\r\n"}
+,{"stream_name":"stdout","time":42.507453087,"data":"Uninstalling scikit-learn-1.6.1:\r\n"}
+,{"stream_name":"stdout","time":43.666198418,"data":"  Successfully uninstalled scikit-learn-1.6.1\r\n"}
+,{"stream_name":"stdout","time":43.868169387,"data":"Found existing installation: tensorflow 2.19.0\r\n"}
+,{"stream_name":"stdout","time":44.271839208,"data":"Uninstalling tensorflow-2.19.0:\r\n"}
+,{"stream_name":"stdout","time":73.210532075,"data":"  Successfully uninstalled tensorflow-2.19.0\r\n"}
+,{"stream_name":"stdout","time":73.775616865,"data":"Note: you may need to restart the kernel to use updated packages.\n"}
+,{"stream_name":"stdout","time":147.053225899,"data":"Looking in links: /kaggle/tmp/setup/wheels\n"}
+,{"stream_name":"stdout","time":147.083627946,"data":"Processing /kaggle/tmp/setup/wheels/unsloth-2025.12.9-py3-none-any.whl\n"}
+,{"stream_name":"stdout","time":147.25890952,"data":"Looking in links: /kaggle/tmp/setup/wheels\n"}
+,{"stream_name":"stdout","time":147.258931872,"data":"Processing /kaggle/tmp/setup/wheels/unsloth-2025.12.9-py3-none-any.whl\n"}
+,{"stream_name":"stdout","time":147.274811076,"data":"Processing /kaggle/tmp/setup/wheels/trl-0.24.0-py3-none-any.whl\n"}
+,{"stream_name":"stdout","time":147.286047494,"data":"Processing /kaggle/tmp/setup/wheels/vllm-0.11.2-cp38-abi3-manylinux1_x86_64.whl\n"}
+,{"stream_name":"stdout","time":147.476864873,"data":"Processing /kaggle/tmp/setup/wheels/trl-0.24.0-py3-none-any.whl\n"}
+,{"stream_name":"stdout","time":147.476888404,"data":"Processing /kaggle/tmp/setup/wheels/vllm-0.11.2-cp38-abi3-manylinux1_x86_64.whl\n"}
+,{"stream_name":"stdout","time":147.588395206,"data":"Processing /kaggle/tmp/setup/wheels/openai_harmony-0.0.8-cp38-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl\n"}
+,{"stream_name":"stdout","time":147.623309438,"data":"Processing /kaggle/tmp/setup/wheels/unsloth_zoo-2025.12.7-py3-none-any.whl (from unsloth)\n"}
+,{"stream_name":"stdout","time":147.628588217,"data":"Requirement already satisfied: wheel\u003e=0.42.0 in /usr/local/lib/python3.12/dist-packages (from unsloth) (0.46.3)\n"}
+,{"stream_name":"stdout","time":147.629198141,"data":"Requirement already satisfied: packaging in /usr/local/lib/python3.12/dist-packages (from unsloth) (26.0)\n"}
+,{"stream_name":"stdout","time":147.630393127,"data":"Requirement already satisfied: torch\u003e=2.4.0 in /usr/local/lib/python3.12/dist-packages (from unsloth) (2.10.0+cu128)\n"}
+,{"stream_name":"stdout","time":147.63098667,"data":"Requirement already satisfied: torchvision in /usr/local/lib/python3.12/dist-packages (from unsloth) (0.25.0+cu128)\n"}
+,{"stream_name":"stdout","time":147.634942789,"data":"Requirement already satisfied: numpy in /usr/local/lib/python3.12/dist-packages (from unsloth) (2.0.2)\n"}
+,{"stream_name":"stdout","time":147.636784794,"data":"Requirement already satisfied: tqdm in /usr/local/lib/python3.12/dist-packages (from unsloth) (4.67.3)\n"}
+,{"stream_name":"stdout","time":147.637807969,"data":"Requirement already satisfied: psutil in /usr/local/lib/python3.12/dist-packages (from unsloth) (5.9.5)\n"}
+,{"stream_name":"stdout","time":147.642085927,"data":"Processing /kaggle/tmp/setup/wheels/tyro-1.0.3-py3-none-any.whl (from unsloth)\n"}
+,{"stream_name":"stdout","time":147.64653802,"data":"Requirement already satisfied: protobuf in /usr/local/lib/python3.12/dist-packages (from unsloth) (5.29.5)\n"}
+,{"stream_name":"stdout","time":147.651267408,"data":"Processing /kaggle/tmp/setup/wheels/xformers-0.0.33.post1-cp39-abi3-manylinux_2_28_x86_64.whl (from unsloth)\n"}
+,{"stream_name":"stdout","time":147.753924615,"data":"Processing /kaggle/tmp/setup/wheels/bitsandbytes-0.49.0-py3-none-manylinux_2_24_x86_64.whl (from unsloth)\n"}
+,{"stream_name":"stdout","time":147.790369288,"data":"Processing /kaggle/tmp/setup/wheels/openai_harmony-0.0.8-cp38-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl\n"}
+,{"stream_name":"stdout","time":147.790382654,"data":"Processing /kaggle/tmp/setup/wheels/unsloth_zoo-2025.12.7-py3-none-any.whl (from unsloth)\n"}
+,{"stream_name":"stdout","time":147.790384345,"data":"Requirement already satisfied: wheel\u003e=0.42.0 in /usr/local/lib/python3.12/dist-packages (from unsloth) (0.46.3)\n"}
+,{"stream_name":"stdout","time":147.790385819,"data":"Requirement already satisfied: packaging in /usr/local/lib/python3.12/dist-packages (from unsloth) (26.0)\n"}
+,{"stream_name":"stdout","time":147.790387227,"data":"Requirement already satisfied: torch\u003e=2.4.0 in /usr/local/lib/python3.12/dist-packages (from unsloth) (2.10.0+cu128)\n"}
+,{"stream_name":"stdout","time":147.790388533,"data":"Requirement already satisfied: torchvision in /usr/local/lib/python3.12/dist-packages (from unsloth) (0.25.0+cu128)\n"}
+,{"stream_name":"stdout","time":147.790389687,"data":"Requirement already satisfied: numpy in /usr/local/lib/python3.12/dist-packages (from unsloth) (2.0.2)\n"}
+,{"stream_name":"stdout","time":147.7903909,"data":"Requirement already satisfied: tqdm in /usr/local/lib/python3.12/dist-packages (from unsloth) (4.67.3)\n"}
+,{"stream_name":"stdout","time":147.790392017,"data":"Requirement already satisfied: psutil in /usr/local/lib/python3.12/dist-packages (from unsloth) (5.9.5)\n"}
+,{"stream_name":"stdout","time":147.790393317,"data":"Processing /kaggle/tmp/setup/wheels/tyro-1.0.3-py3-none-any.whl (from unsloth)\n"}
+,{"stream_name":"stdout","time":147.790394418,"data":"Requirement already satisfied: protobuf in /usr/local/lib/python3.12/dist-packages (from unsloth) (5.29.5)\n"}
+,{"stream_name":"stdout","time":147.790395667,"data":"Processing /kaggle/tmp/setup/wheels/xformers-0.0.33.post1-cp39-abi3-manylinux_2_28_x86_64.whl (from unsloth)\n"}
+,{"stream_name":"stdout","time":147.790396851,"data":"Processing /kaggle/tmp/setup/wheels/bitsandbytes-0.49.0-py3-none-manylinux_2_24_x86_64.whl (from unsloth)\n"}
+,{"stream_name":"stdout","time":147.804041568,"data":"Requirement already satisfied: triton\u003e=3.0.0 in /usr/local/lib/python3.12/dist-packages (from unsloth) (3.6.0)\n"}
+,{"stream_name":"stdout","time":147.804731315,"data":"Requirement already satisfied: sentencepiece\u003e=0.2.0 in /usr/local/lib/python3.12/dist-packages (from unsloth) (0.2.1)\n"}
+,{"stream_name":"stdout","time":147.810250606,"data":"Processing /kaggle/tmp/setup/wheels/datasets-4.3.0-py3-none-any.whl (from unsloth)\n"}
+,{"stream_name":"stdout","time":147.827944882,"data":"Requirement already satisfied: accelerate\u003e=0.34.1 in /usr/local/lib/python3.12/dist-packages (from unsloth) (1.12.0)\n"}
+,{"stream_name":"stdout","time":147.829037024,"data":"Requirement already satisfied: peft!=0.11.0,\u003e=0.7.1 in /usr/local/lib/python3.12/dist-packages (from unsloth) (0.18.1)\n"}
+,{"stream_name":"stdout","time":147.830307603,"data":"Requirement already satisfied: huggingface_hub\u003e=0.34.0 in /usr/local/lib/python3.12/dist-packages (from unsloth) (1.4.1)\n"}
+,{"stream_name":"stdout","time":147.834837568,"data":"Processing /kaggle/tmp/setup/wheels/hf_transfer-0.1.9-cp38-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (from unsloth)\n"}
+,{"stream_name":"stdout","time":147.84015392,"data":"Requirement already satisfied: diffusers in /usr/local/lib/python3.12/dist-packages (from unsloth) (0.36.0)\n"}
+,{"stream_name":"stdout","time":147.845941948,"data":"Processing /kaggle/tmp/setup/wheels/transformers-4.57.3-py3-none-any.whl (from unsloth)\n"}
+,{"stream_name":"stdout","time":148.000878716,"data":"Requirement already satisfied: regex in /usr/local/lib/python3.12/dist-packages (from vllm) (2025.11.3)\n"}
+,{"stream_name":"stdout","time":148.001490406,"data":"Requirement already satisfied: cachetools in /usr/local/lib/python3.12/dist-packages (from vllm) (6.2.6)\n"}
+,{"stream_name":"stdout","time":148.005408763,"data":"Requirement already satisfied: requests\u003e=2.26.0 in /usr/local/lib/python3.12/dist-packages (from vllm) (2.32.4)\n"}
+,{"stream_name":"stdout","time":148.005639157,"data":"Requirement already satisfied: triton\u003e=3.0.0 in /usr/local/lib/python3.12/dist-packages (from unsloth) (3.6.0)\n"}
+,{"stream_name":"stdout","time":148.005649467,"data":"Requirement already satisfied: sentencepiece\u003e=0.2.0 in /usr/local/lib/python3.12/dist-packages (from unsloth) (0.2.1)\n"}
+,{"stream_name":"stdout","time":148.005651512,"data":"Processing /kaggle/tmp/setup/wheels/datasets-4.3.0-py3-none-any.whl (from unsloth)\n"}
+,{"stream_name":"stdout","time":148.005652907,"data":"Requirement already satisfied: accelerate\u003e=0.34.1 in /usr/local/lib/python3.12/dist-packages (from unsloth) (1.12.0)\n"}
+,{"stream_name":"stdout","time":148.005654259,"data":"Requirement already satisfied: peft!=0.11.0,\u003e=0.7.1 in /usr/local/lib/python3.12/dist-packages (from unsloth) (0.18.1)\n"}
+,{"stream_name":"stdout","time":148.005655622,"data":"Requirement already satisfied: huggingface_hub\u003e=0.34.0 in /usr/local/lib/python3.12/dist-packages (from unsloth) (1.4.1)\n"}
+,{"stream_name":"stdout","time":148.005657373,"data":"Processing /kaggle/tmp/setup/wheels/hf_transfer-0.1.9-cp38-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (from unsloth)\n"}
+,{"stream_name":"stdout","time":148.005658715,"data":"Requirement already satisfied: diffusers in /usr/local/lib/python3.12/dist-packages (from unsloth) (0.36.0)\n"}
+,{"stream_name":"stdout","time":148.005659999,"data":"Processing /kaggle/tmp/setup/wheels/transformers-4.57.3-py3-none-any.whl (from unsloth)\n"}
+,{"stream_name":"stdout","time":148.005661295,"data":"Requirement already satisfied: regex in /usr/local/lib/python3.12/dist-packages (from vllm) (2025.11.3)\n"}
+,{"stream_name":"stdout","time":148.005673617,"data":"Requirement already satisfied: cachetools in /usr/local/lib/python3.12/dist-packages (from vllm) (6.2.6)\n"}
+,{"stream_name":"stdout","time":148.006922513,"data":"Requirement already satisfied: blake3 in /usr/local/lib/python3.12/dist-packages (from vllm) (1.0.8)\n"}
+,{"stream_name":"stdout","time":148.007467728,"data":"Requirement already satisfied: py-cpuinfo in /usr/local/lib/python3.12/dist-packages (from vllm) (9.0.0)\n"}
+,{"stream_name":"stdout","time":148.009750805,"data":"Requirement already satisfied: tokenizers\u003e=0.21.1 in /usr/local/lib/python3.12/dist-packages (from vllm) (0.22.2)\n"}
+,{"stream_name":"stdout","time":148.0112279,"data":"Requirement already satisfied: fastapi\u003e=0.115.0 in /usr/local/lib/python3.12/dist-packages (from fastapi[standard]\u003e=0.115.0-\u003evllm) (0.133.0)\n"}
+,{"stream_name":"stdout","time":148.012643862,"data":"Requirement already satisfied: aiohttp in /usr/local/lib/python3.12/dist-packages (from vllm) (3.13.3)\n"}
+,{"stream_name":"stdout","time":148.01385629,"data":"Requirement already satisfied: openai\u003e=1.99.1 in /usr/local/lib/python3.12/dist-packages (from vllm) (2.23.0)\n"}
+,{"stream_name":"stdout","time":148.015337589,"data":"Requirement already satisfied: pydantic\u003e=2.12.0 in /usr/local/lib/python3.12/dist-packages (from vllm) (2.12.3)\n"}
+,{"stream_name":"stdout","time":148.015970244,"data":"Requirement already satisfied: prometheus_client\u003e=0.18.0 in /usr/local/lib/python3.12/dist-packages (from vllm) (0.24.1)\n"}
+,{"stream_name":"stdout","time":148.016629908,"data":"Requirement already satisfied: pillow in /usr/local/lib/python3.12/dist-packages (from vllm) (11.3.0)\n"}
+,{"stream_name":"stdout","time":148.021447254,"data":"Processing /kaggle/tmp/setup/wheels/prometheus_fastapi_instrumentator-7.1.0-py3-none-any.whl (from vllm)\n"}
+,{"stream_name":"stdout","time":148.023538482,"data":"Requirement already satisfied: tiktoken\u003e=0.6.0 in /usr/local/lib/python3.12/dist-packages (from vllm) (0.12.0)\n"}
+,{"stream_name":"stdout","time":148.028346072,"data":"Processing /kaggle/tmp/setup/wheels/lm_format_enforcer-0.11.3-py3-none-any.whl (from vllm)\n"}
+,{"stream_name":"stdout","time":148.034327347,"data":"Processing /kaggle/tmp/setup/wheels/llguidance-1.3.0-cp39-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (from vllm)\n"}
+,{"stream_name":"stdout","time":148.042740722,"data":"Processing /kaggle/tmp/setup/wheels/outlines_core-0.2.11-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (from vllm)\n"}
+,{"stream_name":"stdout","time":148.051724569,"data":"Processing /kaggle/tmp/setup/wheels/diskcache-5.6.3-py3-none-any.whl (from vllm)\n"}
+,{"stream_name":"stdout","time":148.057729025,"data":"Processing /kaggle/tmp/setup/wheels/lark-1.2.2-py3-none-any.whl (from vllm)\n"}
+,{"stream_name":"stdout","time":148.064049084,"data":"Processing /kaggle/tmp/setup/wheels/xgrammar-0.1.25-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (from vllm)\n"}
+,{"stream_name":"stdout","time":148.074509205,"data":"Requirement already satisfied: typing_extensions\u003e=4.10 in /usr/local/lib/python3.12/dist-packages (from vllm) (4.15.0)\n"}
+,{"stream_name":"stdout","time":148.074902608,"data":"Requirement already satisfied: filelock\u003e=3.16.1 in /usr/local/lib/python3.12/dist-packages (from vllm) (3.24.3)\n"}
+,{"stream_name":"stdout","time":148.079134803,"data":"Processing /kaggle/tmp/setup/wheels/partial_json_parser-0.2.1.1.post7-py3-none-any.whl (from vllm)\n"}
+,{"stream_name":"stdout","time":148.080914434,"data":"Requirement already satisfied: pyzmq\u003e=25.0.0 in /usr/local/lib/python3.12/dist-packages (from vllm) (26.2.1)\n"}
+,{"stream_name":"stdout","time":148.085082274,"data":"Processing /kaggle/tmp/setup/wheels/msgspec-0.20.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (from vllm)\n"}
+,{"stream_name":"stdout","time":148.090895282,"data":"Processing /kaggle/tmp/setup/wheels/gguf-0.17.1-py3-none-any.whl (from vllm)\n"}
+,{"stream_name":"stdout","time":148.096547363,"data":"Processing /kaggle/tmp/setup/wheels/mistral_common-1.8.8-py3-none-any.whl (from mistral_common[image]\u003e=1.8.5-\u003evllm)\n"}
+,{"stream_name":"stdout","time":148.10526714,"data":"Requirement already satisfied: opencv-python-headless\u003e=4.11.0 in /usr/local/lib/python3.12/dist-packages (from vllm) (4.13.0.92)\n"}
+,{"stream_name":"stdout","time":148.105856799,"data":"Requirement already satisfied: pyyaml in /usr/local/lib/python3.12/dist-packages (from vllm) (6.0.3)\n"}
+,{"stream_name":"stdout","time":148.106517618,"data":"Requirement already satisfied: six\u003e=1.16.0 in /usr/local/lib/python3.12/dist-packages (from vllm) (1.17.0)\n"}
+,{"stream_name":"stdout","time":148.111358048,"data":"Processing /kaggle/tmp/setup/wheels/setuptools-80.9.0-py3-none-any.whl (from vllm)\n"}
+,{"stream_name":"stdout","time":148.119957079,"data":"Requirement already satisfied: einops in /usr/local/lib/python3.12/dist-packages (from vllm) (0.8.2)\n"}
+,{"stream_name":"stdout","time":148.124428484,"data":"Processing /kaggle/tmp/setup/wheels/compressed_tensors-0.12.2-py3-none-any.whl (from vllm)\n"}
+,{"stream_name":"stdout","time":148.130915115,"data":"Processing /kaggle/tmp/setup/wheels/depyf-0.20.0-py3-none-any.whl (from vllm)\n"}
+,{"stream_name":"stdout","time":148.132746974,"data":"Requirement already satisfied: cloudpickle in /usr/local/lib/python3.12/dist-packages (from vllm) (3.1.2)\n"}
+,{"stream_name":"stdout","time":148.133397993,"data":"Requirement already satisfied: watchfiles in /usr/local/lib/python3.12/dist-packages (from vllm) (1.1.1)\n"}
+,{"stream_name":"stdout","time":148.13401716,"data":"Requirement already satisfied: python-json-logger in /usr/local/lib/python3.12/dist-packages (from vllm) (4.0.0)\n"}
+,{"stream_name":"stdout","time":148.138301703,"data":"Requirement already satisfied: scipy in /usr/local/lib/python3.12/dist-packages (from vllm) (1.16.3)\n"}
+,{"stream_name":"stdout","time":148.138919886,"data":"Requirement already satisfied: ninja in /usr/local/lib/python3.12/dist-packages (from vllm) (1.13.0)\n"}
+,{"stream_name":"stdout","time":148.1436373,"data":"Processing /kaggle/tmp/setup/wheels/pybase64-1.4.3-cp312-cp312-manylinux1_x86_64.manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_5_x86_64.whl (from vllm)\n"}
+,{"stream_name":"stdout","time":148.149598052,"data":"Processing /kaggle/tmp/setup/wheels/cbor2-5.7.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (from vllm)\n"}
+,{"stream_name":"stdout","time":148.155540778,"data":"Processing /kaggle/tmp/setup/wheels/setproctitle-1.3.7-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (from vllm)\n"}
+,{"stream_name":"stdout","time":148.161899371,"data":"Processing /kaggle/tmp/setup/wheels/anthropic-0.71.0-py3-none-any.whl (from vllm)\n"}
+,{"stream_name":"stdout","time":148.170214793,"data":"Processing /kaggle/tmp/setup/wheels/model_hosting_container_standards-0.1.12-py3-none-any.whl (from vllm)\n"}
+,{"stream_name":"stdout","time":148.176675777,"data":"Processing /kaggle/tmp/setup/wheels/numba-0.61.2-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (from vllm)\n"}
+,{"stream_name":"stdout","time":148.186054886,"data":"Requirement already satisfied: ray\u003e=2.48.0 in /usr/local/lib/python3.12/dist-packages (from ray[cgraph]\u003e=2.48.0-\u003evllm) (2.54.0)\n"}
+,{"stream_name":"stdout","time":148.192046825,"data":"Processing /kaggle/tmp/setup/wheels/torch-2.9.0+cu128-cp312-cp312-manylinux_2_28_x86_64.whl (from unsloth)\n"}
+,{"stream_name":"stdout","time":148.207072829,"data":"Requirement already satisfied: requests\u003e=2.26.0 in /usr/local/lib/python3.12/dist-packages (from vllm) (2.32.4)\n"}
+,{"stream_name":"stdout","time":148.207081781,"data":"Requirement already satisfied: blake3 in /usr/local/lib/python3.12/dist-packages (from vllm) (1.0.8)\n"}
+,{"stream_name":"stdout","time":148.207083424,"data":"Requirement already satisfied: py-cpuinfo in /usr/local/lib/python3.12/dist-packages (from vllm) (9.0.0)\n"}
+,{"stream_name":"stdout","time":148.207084912,"data":"Requirement already satisfied: tokenizers\u003e=0.21.1 in /usr/local/lib/python3.12/dist-packages (from vllm) (0.22.2)\n"}
+,{"stream_name":"stdout","time":148.207086267,"data":"Requirement already satisfied: fastapi\u003e=0.115.0 in /usr/local/lib/python3.12/dist-packages (from fastapi[standard]\u003e=0.115.0-\u003evllm) (0.133.0)\n"}
+,{"stream_name":"stdout","time":148.207087775,"data":"Requirement already satisfied: aiohttp in /usr/local/lib/python3.12/dist-packages (from vllm) (3.13.3)\n"}
+,{"stream_name":"stdout","time":148.207089251,"data":"Requirement already satisfied: openai\u003e=1.99.1 in /usr/local/lib/python3.12/dist-packages (from vllm) (2.23.0)\n"}
+,{"stream_name":"stdout","time":148.20709057,"data":"Requirement already satisfied: pydantic\u003e=2.12.0 in /usr/local/lib/python3.12/dist-packages (from vllm) (2.12.3)\n"}
+,{"stream_name":"stdout","time":148.207091861,"data":"Requirement already satisfied: prometheus_client\u003e=0.18.0 in /usr/local/lib/python3.12/dist-packages (from vllm) (0.24.1)\n"}
+,{"stream_name":"stdout","time":148.207093176,"data":"Requirement already satisfied: pillow in /usr/local/lib/python3.12/dist-packages (from vllm) (11.3.0)\n"}
+,{"stream_name":"stdout","time":148.207094563,"data":"Processing /kaggle/tmp/setup/wheels/prometheus_fastapi_instrumentator-7.1.0-py3-none-any.whl (from vllm)\n"}
+,{"stream_name":"stdout","time":148.20709584,"data":"Requirement already satisfied: tiktoken\u003e=0.6.0 in /usr/local/lib/python3.12/dist-packages (from vllm) (0.12.0)\n"}
+,{"stream_name":"stdout","time":148.207097263,"data":"Processing /kaggle/tmp/setup/wheels/lm_format_enforcer-0.11.3-py3-none-any.whl (from vllm)\n"}
+,{"stream_name":"stdout","time":148.207098502,"data":"Processing /kaggle/tmp/setup/wheels/llguidance-1.3.0-cp39-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (from vllm)\n"}
+,{"stream_name":"stdout","time":148.207099783,"data":"Processing /kaggle/tmp/setup/wheels/outlines_core-0.2.11-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (from vllm)\n"}
+,{"stream_name":"stdout","time":148.207101094,"data":"Processing /kaggle/tmp/setup/wheels/diskcache-5.6.3-py3-none-any.whl (from vllm)\n"}
+,{"stream_name":"stdout","time":148.207102439,"data":"Processing /kaggle/tmp/setup/wheels/lark-1.2.2-py3-none-any.whl (from vllm)\n"}
+,{"stream_name":"stdout","time":148.207103651,"data":"Processing /kaggle/tmp/setup/wheels/xgrammar-0.1.25-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (from vllm)\n"}
+,{"stream_name":"stdout","time":148.207105253,"data":"Requirement already satisfied: typing_extensions\u003e=4.10 in /usr/local/lib/python3.12/dist-packages (from vllm) (4.15.0)\n"}
+,{"stream_name":"stdout","time":148.207106579,"data":"Requirement already satisfied: filelock\u003e=3.16.1 in /usr/local/lib/python3.12/dist-packages (from vllm) (3.24.3)\n"}
+,{"stream_name":"stdout","time":148.207108076,"data":"Processing /kaggle/tmp/setup/wheels/partial_json_parser-0.2.1.1.post7-py3-none-any.whl (from vllm)\n"}
+,{"stream_name":"stdout","time":148.207109336,"data":"Requirement already satisfied: pyzmq\u003e=25.0.0 in /usr/local/lib/python3.12/dist-packages (from vllm) (26.2.1)\n"}
+,{"stream_name":"stdout","time":148.207110658,"data":"Processing /kaggle/tmp/setup/wheels/msgspec-0.20.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (from vllm)\n"}
+,{"stream_name":"stdout","time":148.207113723,"data":"Processing /kaggle/tmp/setup/wheels/gguf-0.17.1-py3-none-any.whl (from vllm)\n"}
+,{"stream_name":"stdout","time":148.207115008,"data":"Processing /kaggle/tmp/setup/wheels/mistral_common-1.8.8-py3-none-any.whl (from mistral_common[image]\u003e=1.8.5-\u003evllm)\n"}
+,{"stream_name":"stdout","time":148.207116462,"data":"Requirement already satisfied: opencv-python-headless\u003e=4.11.0 in /usr/local/lib/python3.12/dist-packages (from vllm) (4.13.0.92)\n"}
+,{"stream_name":"stdout","time":148.207117882,"data":"Requirement already satisfied: pyyaml in /usr/local/lib/python3.12/dist-packages (from vllm) (6.0.3)\n"}
+,{"stream_name":"stdout","time":148.20711913,"data":"Requirement already satisfied: six\u003e=1.16.0 in /usr/local/lib/python3.12/dist-packages (from vllm) (1.17.0)\n"}
+,{"stream_name":"stdout","time":148.207120432,"data":"Processing /kaggle/tmp/setup/wheels/setuptools-80.9.0-py3-none-any.whl (from vllm)\n"}
+,{"stream_name":"stdout","time":148.207121663,"data":"Requirement already satisfied: einops in /usr/local/lib/python3.12/dist-packages (from vllm) (0.8.2)\n"}
+,{"stream_name":"stdout","time":148.207122919,"data":"Processing /kaggle/tmp/setup/wheels/compressed_tensors-0.12.2-py3-none-any.whl (from vllm)\n"}
+,{"stream_name":"stdout","time":148.207124156,"data":"Processing /kaggle/tmp/setup/wheels/depyf-0.20.0-py3-none-any.whl (from vllm)\n"}
+,{"stream_name":"stdout","time":148.20712543,"data":"Requirement already satisfied: cloudpickle in /usr/local/lib/python3.12/dist-packages (from vllm) (3.1.2)\n"}
+,{"stream_name":"stdout","time":148.207126694,"data":"Requirement already satisfied: watchfiles in /usr/local/lib/python3.12/dist-packages (from vllm) (1.1.1)\n"}
+,{"stream_name":"stdout","time":148.207127971,"data":"Requirement already satisfied: python-json-logger in /usr/local/lib/python3.12/dist-packages (from vllm) (4.0.0)\n"}
+,{"stream_name":"stdout","time":148.207129244,"data":"Requirement already satisfied: scipy in /usr/local/lib/python3.12/dist-packages (from vllm) (1.16.3)\n"}
+,{"stream_name":"stdout","time":148.207130488,"data":"Requirement already satisfied: ninja in /usr/local/lib/python3.12/dist-packages (from vllm) (1.13.0)\n"}
+,{"stream_name":"stdout","time":148.207132025,"data":"Processing /kaggle/tmp/setup/wheels/pybase64-1.4.3-cp312-cp312-manylinux1_x86_64.manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_5_x86_64.whl (from vllm)\n"}
+,{"stream_name":"stdout","time":148.207133393,"data":"Processing /kaggle/tmp/setup/wheels/cbor2-5.7.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (from vllm)\n"}
+,{"stream_name":"stdout","time":148.207134734,"data":"Processing /kaggle/tmp/setup/wheels/setproctitle-1.3.7-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (from vllm)\n"}
+,{"stream_name":"stdout","time":148.207136079,"data":"Processing /kaggle/tmp/setup/wheels/anthropic-0.71.0-py3-none-any.whl (from vllm)\n"}
+,{"stream_name":"stdout","time":148.207137319,"data":"Processing /kaggle/tmp/setup/wheels/model_hosting_container_standards-0.1.12-py3-none-any.whl (from vllm)\n"}
+,{"stream_name":"stdout","time":148.207138606,"data":"Processing /kaggle/tmp/setup/wheels/numba-0.61.2-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (from vllm)\n"}
+,{"stream_name":"stdout","time":148.207140192,"data":"Requirement already satisfied: ray\u003e=2.48.0 in /usr/local/lib/python3.12/dist-packages (from ray[cgraph]\u003e=2.48.0-\u003evllm) (2.54.0)\n"}
+,{"stream_name":"stdout","time":148.207141792,"data":"Processing /kaggle/tmp/setup/wheels/torch-2.9.0+cu128-cp312-cp312-manylinux_2_28_x86_64.whl (from unsloth)\n"}
+,{"stream_name":"stdout","time":148.985001091,"data":"Processing /kaggle/tmp/setup/wheels/torchaudio-2.9.0+cu128-cp312-cp312-manylinux_2_28_x86_64.whl (from vllm)\n"}
+,{"stream_name":"stdout","time":148.993106389,"data":"Processing /kaggle/tmp/setup/wheels/torchvision-0.24.0+cu128-cp312-cp312-manylinux_2_28_x86_64.whl (from unsloth)\n"}
+,{"stream_name":"stdout","time":149.006795285,"data":"Processing /kaggle/tmp/setup/wheels/flashinfer_python-0.5.2-py3-none-any.whl (from vllm)\n"}
+,{"stream_name":"stdout","time":149.023383917,"data":"Requirement already satisfied: anyio\u003c5,\u003e=3.5.0 in /usr/local/lib/python3.12/dist-packages (from anthropic==0.71.0-\u003evllm) (4.12.1)\n"}
+,{"stream_name":"stdout","time":149.024182774,"data":"Requirement already satisfied: distro\u003c2,\u003e=1.7.0 in /usr/local/lib/python3.12/dist-packages (from anthropic==0.71.0-\u003evllm) (1.9.0)\n"}
+,{"stream_name":"stdout","time":149.024901086,"data":"Requirement already satisfied: docstring-parser\u003c1,\u003e=0.15 in /usr/local/lib/python3.12/dist-packages (from anthropic==0.71.0-\u003evllm) (0.17.0)\n"}
+,{"stream_name":"stdout","time":149.025708088,"data":"Requirement already satisfied: httpx\u003c1,\u003e=0.25.0 in /usr/local/lib/python3.12/dist-packages (from anthropic==0.71.0-\u003evllm) (0.28.1)\n"}
+,{"stream_name":"stdout","time":149.0264711,"data":"Requirement already satisfied: jiter\u003c1,\u003e=0.4.0 in /usr/local/lib/python3.12/dist-packages (from anthropic==0.71.0-\u003evllm) (0.10.0)\n"}
+,{"stream_name":"stdout","time":149.02791974,"data":"Requirement already satisfied: sniffio in /usr/local/lib/python3.12/dist-packages (from anthropic==0.71.0-\u003evllm) (1.3.1)\n"}
+,{"stream_name":"stdout","time":149.03671858,"data":"Processing /kaggle/tmp/setup/wheels/loguru-0.7.3-py3-none-any.whl (from compressed-tensors==0.12.2-\u003evllm)\n"}
+,{"stream_name":"stdout","time":149.046584829,"data":"Processing /kaggle/tmp/setup/wheels/astor-0.8.1-py2.py3-none-any.whl (from depyf==0.20.0-\u003evllm)\n"}
+,{"stream_name":"stdout","time":149.048360508,"data":"Requirement already satisfied: dill in /usr/local/lib/python3.12/dist-packages (from depyf==0.20.0-\u003evllm) (0.4.1)\n"}
+,{"stream_name":"stdout","time":149.069219102,"data":"Processing /kaggle/tmp/setup/wheels/apache_tvm_ffi-0.1.7-cp312-abi3-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (from flashinfer-python==0.5.2-\u003evllm)\n"}
+,{"stream_name":"stdout","time":149.073586824,"data":"Requirement already satisfied: click in /usr/local/lib/python3.12/dist-packages (from flashinfer-python==0.5.2-\u003evllm) (8.3.1)\n"}
+,{"stream_name":"stdout","time":149.080671521,"data":"Processing /kaggle/tmp/setup/wheels/nvidia_cudnn_frontend-1.17.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (from flashinfer-python==0.5.2-\u003evllm)\n"}
+,{"stream_name":"stdout","time":149.088788751,"data":"Processing /kaggle/tmp/setup/wheels/nvidia_cutlass_dsl-4.3.4-cp312-cp312-manylinux_2_28_x86_64.whl (from flashinfer-python==0.5.2-\u003evllm)\n"}
+,{"stream_name":"stdout","time":149.138357026,"data":"Requirement already satisfied: nvidia-ml-py in /usr/local/lib/python3.12/dist-packages (from flashinfer-python==0.5.2-\u003evllm) (13.590.48)\n"}
+,{"stream_name":"stdout","time":149.140116909,"data":"Requirement already satisfied: tabulate in /usr/local/lib/python3.12/dist-packages (from flashinfer-python==0.5.2-\u003evllm) (0.9.0)\n"}
+,{"stream_name":"stdout","time":149.148159718,"data":"Processing /kaggle/tmp/setup/wheels/interegular-0.3.3-py37-none-any.whl (from lm-format-enforcer==0.11.3-\u003evllm)\n"}
+,{"stream_name":"stdout","time":149.155858253,"data":"Processing /kaggle/tmp/setup/wheels/llvmlite-0.44.0-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (from numba==0.61.2-\u003evllm)\n"}
+,{"stream_name":"stdout","time":149.187214215,"data":"Processing /kaggle/tmp/setup/wheels/torchaudio-2.9.0+cu128-cp312-cp312-manylinux_2_28_x86_64.whl (from vllm)\n"}
+,{"stream_name":"stdout","time":149.187245972,"data":"Processing /kaggle/tmp/setup/wheels/torchvision-0.24.0+cu128-cp312-cp312-manylinux_2_28_x86_64.whl (from unsloth)\n"}
+,{"stream_name":"stdout","time":149.187248162,"data":"Processing /kaggle/tmp/setup/wheels/flashinfer_python-0.5.2-py3-none-any.whl (from vllm)\n"}
+,{"stream_name":"stdout","time":149.187249508,"data":"Requirement already satisfied: anyio\u003c5,\u003e=3.5.0 in /usr/local/lib/python3.12/dist-packages (from anthropic==0.71.0-\u003evllm) (4.12.1)\n"}
+,{"stream_name":"stdout","time":149.187251398,"data":"Requirement already satisfied: distro\u003c2,\u003e=1.7.0 in /usr/local/lib/python3.12/dist-packages (from anthropic==0.71.0-\u003evllm) (1.9.0)\n"}
+,{"stream_name":"stdout","time":149.187252951,"data":"Requirement already satisfied: docstring-parser\u003c1,\u003e=0.15 in /usr/local/lib/python3.12/dist-packages (from anthropic==0.71.0-\u003evllm) (0.17.0)\n"}
+,{"stream_name":"stdout","time":149.187254353,"data":"Requirement already satisfied: httpx\u003c1,\u003e=0.25.0 in /usr/local/lib/python3.12/dist-packages (from anthropic==0.71.0-\u003evllm) (0.28.1)\n"}
+,{"stream_name":"stdout","time":149.187255716,"data":"Requirement already satisfied: jiter\u003c1,\u003e=0.4.0 in /usr/local/lib/python3.12/dist-packages (from anthropic==0.71.0-\u003evllm) (0.10.0)\n"}
+,{"stream_name":"stdout","time":149.187257121,"data":"Requirement already satisfied: sniffio in /usr/local/lib/python3.12/dist-packages (from anthropic==0.71.0-\u003evllm) (1.3.1)\n"}
+,{"stream_name":"stdout","time":149.187258563,"data":"Processing /kaggle/tmp/setup/wheels/loguru-0.7.3-py3-none-any.whl (from compressed-tensors==0.12.2-\u003evllm)\n"}
+,{"stream_name":"stdout","time":149.187259878,"data":"Processing /kaggle/tmp/setup/wheels/astor-0.8.1-py2.py3-none-any.whl (from depyf==0.20.0-\u003evllm)\n"}
+,{"stream_name":"stdout","time":149.187261159,"data":"Requirement already satisfied: dill in /usr/local/lib/python3.12/dist-packages (from depyf==0.20.0-\u003evllm) (0.4.1)\n"}
+,{"stream_name":"stdout","time":149.187262499,"data":"Processing /kaggle/tmp/setup/wheels/apache_tvm_ffi-0.1.7-cp312-abi3-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (from flashinfer-python==0.5.2-\u003evllm)\n"}
+,{"stream_name":"stdout","time":149.187264015,"data":"Requirement already satisfied: click in /usr/local/lib/python3.12/dist-packages (from flashinfer-python==0.5.2-\u003evllm) (8.3.1)\n"}
+,{"stream_name":"stdout","time":149.187265382,"data":"Processing /kaggle/tmp/setup/wheels/nvidia_cudnn_frontend-1.17.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (from flashinfer-python==0.5.2-\u003evllm)\n"}
+,{"stream_name":"stdout","time":149.187266807,"data":"Processing /kaggle/tmp/setup/wheels/nvidia_cutlass_dsl-4.3.4-cp312-cp312-manylinux_2_28_x86_64.whl (from flashinfer-python==0.5.2-\u003evllm)\n"}
+,{"stream_name":"stdout","time":149.187268666,"data":"Requirement already satisfied: nvidia-ml-py in /usr/local/lib/python3.12/dist-packages (from flashinfer-python==0.5.2-\u003evllm) (13.590.48)\n"}
+,{"stream_name":"stdout","time":149.187270261,"data":"Requirement already satisfied: tabulate in /usr/local/lib/python3.12/dist-packages (from flashinfer-python==0.5.2-\u003evllm) (0.9.0)\n"}
+,{"stream_name":"stdout","time":149.187271611,"data":"Processing /kaggle/tmp/setup/wheels/interegular-0.3.3-py37-none-any.whl (from lm-format-enforcer==0.11.3-\u003evllm)\n"}
+,{"stream_name":"stdout","time":149.187272978,"data":"Processing /kaggle/tmp/setup/wheels/llvmlite-0.44.0-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (from numba==0.61.2-\u003evllm)\n"}
+,{"stream_name":"stdout","time":149.200190184,"data":"Requirement already satisfied: sympy\u003e=1.13.3 in /usr/local/lib/python3.12/dist-packages (from torch\u003e=2.4.0-\u003eunsloth) (1.14.0)\n"}
+,{"stream_name":"stdout","time":149.200949378,"data":"Requirement already satisfied: networkx\u003e=2.5.1 in /usr/local/lib/python3.12/dist-packages (from torch\u003e=2.4.0-\u003eunsloth) (3.6.1)\n"}
+,{"stream_name":"stdout","time":149.201476911,"data":"Requirement already satisfied: jinja2 in /usr/local/lib/python3.12/dist-packages (from torch\u003e=2.4.0-\u003eunsloth) (3.1.6)\n"}
+,{"stream_name":"stdout","time":149.20261573,"data":"Requirement already satisfied: fsspec\u003e=0.8.5 in /usr/local/lib/python3.12/dist-packages (from torch\u003e=2.4.0-\u003eunsloth) (2026.2.0)\n"}
+,{"stream_name":"stdout","time":149.203359319,"data":"Requirement already satisfied: nvidia-cuda-nvrtc-cu12==12.8.93 in /usr/local/lib/python3.12/dist-packages (from torch\u003e=2.4.0-\u003eunsloth) (12.8.93)\n"}
+,{"stream_name":"stdout","time":149.204105188,"data":"Requirement already satisfied: nvidia-cuda-runtime-cu12==12.8.90 in /usr/local/lib/python3.12/dist-packages (from torch\u003e=2.4.0-\u003eunsloth) (12.8.90)\n"}
+,{"stream_name":"stdout","time":149.204800305,"data":"Requirement already satisfied: nvidia-cuda-cupti-cu12==12.8.90 in /usr/local/lib/python3.12/dist-packages (from torch\u003e=2.4.0-\u003eunsloth) (12.8.90)\n"}
+,{"stream_name":"stdout","time":149.205527742,"data":"Requirement already satisfied: nvidia-cudnn-cu12==9.10.2.21 in /usr/local/lib/python3.12/dist-packages (from torch\u003e=2.4.0-\u003eunsloth) (9.10.2.21)\n"}
+,{"stream_name":"stdout","time":149.20625243,"data":"Requirement already satisfied: nvidia-cublas-cu12==12.8.4.1 in /usr/local/lib/python3.12/dist-packages (from torch\u003e=2.4.0-\u003eunsloth) (12.8.4.1)\n"}
+,{"stream_name":"stdout","time":149.207035154,"data":"Requirement already satisfied: nvidia-cufft-cu12==11.3.3.83 in /usr/local/lib/python3.12/dist-packages (from torch\u003e=2.4.0-\u003eunsloth) (11.3.3.83)\n"}
+,{"stream_name":"stdout","time":149.207757201,"data":"Requirement already satisfied: nvidia-curand-cu12==10.3.9.90 in /usr/local/lib/python3.12/dist-packages (from torch\u003e=2.4.0-\u003eunsloth) (10.3.9.90)\n"}
+,{"stream_name":"stdout","time":149.208511924,"data":"Requirement already satisfied: nvidia-cusolver-cu12==11.7.3.90 in /usr/local/lib/python3.12/dist-packages (from torch\u003e=2.4.0-\u003eunsloth) (11.7.3.90)\n"}
+,{"stream_name":"stdout","time":149.209291902,"data":"Requirement already satisfied: nvidia-cusparse-cu12==12.5.8.93 in /usr/local/lib/python3.12/dist-packages (from torch\u003e=2.4.0-\u003eunsloth) (12.5.8.93)\n"}
+,{"stream_name":"stdout","time":149.21007091,"data":"Requirement already satisfied: nvidia-cusparselt-cu12==0.7.1 in /usr/local/lib/python3.12/dist-packages (from torch\u003e=2.4.0-\u003eunsloth) (0.7.1)\n"}
+,{"stream_name":"stdout","time":149.21079562,"data":"Requirement already satisfied: nvidia-nccl-cu12==2.27.5 in /usr/local/lib/python3.12/dist-packages (from torch\u003e=2.4.0-\u003eunsloth) (2.27.5)\n"}
+,{"stream_name":"stdout","time":149.216075871,"data":"Processing /kaggle/tmp/setup/wheels/nvidia_nvshmem_cu12-3.3.20-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (from torch\u003e=2.4.0-\u003eunsloth)\n"}
+,{"stream_name":"stdout","time":149.31709706,"data":"Requirement already satisfied: nvidia-nvtx-cu12==12.8.90 in /usr/local/lib/python3.12/dist-packages (from torch\u003e=2.4.0-\u003eunsloth) (12.8.90)\n"}
+,{"stream_name":"stdout","time":149.317597733,"data":"Requirement already satisfied: nvidia-nvjitlink-cu12==12.8.93 in /usr/local/lib/python3.12/dist-packages (from torch\u003e=2.4.0-\u003eunsloth) (12.8.93)\n"}
+,{"stream_name":"stdout","time":149.318323511,"data":"Requirement already satisfied: nvidia-cufile-cu12==1.13.1.3 in /usr/local/lib/python3.12/dist-packages (from torch\u003e=2.4.0-\u003eunsloth) (1.13.1.3)\n"}
+,{"stream_name":"stdout","time":149.32338353,"data":"Processing /kaggle/tmp/setup/wheels/triton-3.5.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (from unsloth)\n"}
+,{"stream_name":"stdout","time":149.402522482,"data":"Requirement already satisfied: sympy\u003e=1.13.3 in /usr/local/lib/python3.12/dist-packages (from torch\u003e=2.4.0-\u003eunsloth) (1.14.0)\n"}
+,{"stream_name":"stdout","time":149.402539897,"data":"Requirement already satisfied: networkx\u003e=2.5.1 in /usr/local/lib/python3.12/dist-packages (from torch\u003e=2.4.0-\u003eunsloth) (3.6.1)\n"}
+,{"stream_name":"stdout","time":149.40254213,"data":"Requirement already satisfied: jinja2 in /usr/local/lib/python3.12/dist-packages (from torch\u003e=2.4.0-\u003eunsloth) (3.1.6)\n"}
+,{"stream_name":"stdout","time":149.402543728,"data":"Requirement already satisfied: fsspec\u003e=0.8.5 in /usr/local/lib/python3.12/dist-packages (from torch\u003e=2.4.0-\u003eunsloth) (2026.2.0)\n"}
+,{"stream_name":"stdout","time":149.402545274,"data":"Requirement already satisfied: nvidia-cuda-nvrtc-cu12==12.8.93 in /usr/local/lib/python3.12/dist-packages (from torch\u003e=2.4.0-\u003eunsloth) (12.8.93)\n"}
+,{"stream_name":"stdout","time":149.402546739,"data":"Requirement already satisfied: nvidia-cuda-runtime-cu12==12.8.90 in /usr/local/lib/python3.12/dist-packages (from torch\u003e=2.4.0-\u003eunsloth) (12.8.90)\n"}
+,{"stream_name":"stdout","time":149.402548271,"data":"Requirement already satisfied: nvidia-cuda-cupti-cu12==12.8.90 in /usr/local/lib/python3.12/dist-packages (from torch\u003e=2.4.0-\u003eunsloth) (12.8.90)\n"}
+,{"stream_name":"stdout","time":149.402549913,"data":"Requirement already satisfied: nvidia-cudnn-cu12==9.10.2.21 in /usr/local/lib/python3.12/dist-packages (from torch\u003e=2.4.0-\u003eunsloth) (9.10.2.21)\n"}
+,{"stream_name":"stdout","time":149.402551344,"data":"Requirement already satisfied: nvidia-cublas-cu12==12.8.4.1 in /usr/local/lib/python3.12/dist-packages (from torch\u003e=2.4.0-\u003eunsloth) (12.8.4.1)\n"}
+,{"stream_name":"stdout","time":149.402552743,"data":"Requirement already satisfied: nvidia-cufft-cu12==11.3.3.83 in /usr/local/lib/python3.12/dist-packages (from torch\u003e=2.4.0-\u003eunsloth) (11.3.3.83)\n"}
+,{"stream_name":"stdout","time":149.402554246,"data":"Requirement already satisfied: nvidia-curand-cu12==10.3.9.90 in /usr/local/lib/python3.12/dist-packages (from torch\u003e=2.4.0-\u003eunsloth) (10.3.9.90)\n"}
+,{"stream_name":"stdout","time":149.40255566,"data":"Requirement already satisfied: nvidia-cusolver-cu12==11.7.3.90 in /usr/local/lib/python3.12/dist-packages (from torch\u003e=2.4.0-\u003eunsloth) (11.7.3.90)\n"}
+,{"stream_name":"stdout","time":149.40255709,"data":"Requirement already satisfied: nvidia-cusparse-cu12==12.5.8.93 in /usr/local/lib/python3.12/dist-packages (from torch\u003e=2.4.0-\u003eunsloth) (12.5.8.93)\n"}
+,{"stream_name":"stdout","time":149.402558478,"data":"Requirement already satisfied: nvidia-cusparselt-cu12==0.7.1 in /usr/local/lib/python3.12/dist-packages (from torch\u003e=2.4.0-\u003eunsloth) (0.7.1)\n"}
+,{"stream_name":"stdout","time":149.402560751,"data":"Requirement already satisfied: nvidia-nccl-cu12==2.27.5 in /usr/local/lib/python3.12/dist-packages (from torch\u003e=2.4.0-\u003eunsloth) (2.27.5)\n"}
+,{"stream_name":"stdout","time":149.402562213,"data":"Processing /kaggle/tmp/setup/wheels/nvidia_nvshmem_cu12-3.3.20-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (from torch\u003e=2.4.0-\u003eunsloth)\n"}
+,{"stream_name":"stdout","time":149.402563707,"data":"Requirement already satisfied: nvidia-nvtx-cu12==12.8.90 in /usr/local/lib/python3.12/dist-packages (from torch\u003e=2.4.0-\u003eunsloth) (12.8.90)\n"}
+,{"stream_name":"stdout","time":149.402565157,"data":"Requirement already satisfied: nvidia-nvjitlink-cu12==12.8.93 in /usr/local/lib/python3.12/dist-packages (from torch\u003e=2.4.0-\u003eunsloth) (12.8.93)\n"}
+,{"stream_name":"stdout","time":149.402574326,"data":"Requirement already satisfied: nvidia-cufile-cu12==1.13.1.3 in /usr/local/lib/python3.12/dist-packages (from torch\u003e=2.4.0-\u003eunsloth) (1.13.1.3)\n"}
+,{"stream_name":"stdout","time":149.402575826,"data":"Processing /kaggle/tmp/setup/wheels/triton-3.5.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (from unsloth)\n"}
+,{"stream_name":"stdout","time":149.516305277,"data":"Requirement already satisfied: safetensors\u003e=0.4.3 in /usr/local/lib/python3.12/dist-packages (from accelerate\u003e=0.34.1-\u003eunsloth) (0.7.0)\n"}
+,{"stream_name":"stdout","time":149.534886315,"data":"Requirement already satisfied: pyarrow\u003e=21.0.0 in /usr/local/lib/python3.12/dist-packages (from datasets!=4.0.*,!=4.1.0,\u003c4.4.0,\u003e=3.4.1-\u003eunsloth) (23.0.1)\n"}
+,{"stream_name":"stdout","time":149.540192166,"data":"Processing /kaggle/tmp/setup/wheels/dill-0.4.0-py3-none-any.whl (from depyf==0.20.0-\u003evllm)\n"}
+,{"stream_name":"stdout","time":149.548312764,"data":"Requirement already satisfied: pandas in /usr/local/lib/python3.12/dist-packages (from datasets!=4.0.*,!=4.1.0,\u003c4.4.0,\u003e=3.4.1-\u003eunsloth) (2.3.3)\n"}
+,{"stream_name":"stdout","time":149.550921033,"data":"Requirement already satisfied: xxhash in /usr/local/lib/python3.12/dist-packages (from datasets!=4.0.*,!=4.1.0,\u003c4.4.0,\u003e=3.4.1-\u003eunsloth) (3.6.0)\n"}
+,{"stream_name":"stdout","time":149.55176287,"data":"Requirement already satisfied: multiprocess\u003c0.70.17 in /usr/local/lib/python3.12/dist-packages (from datasets!=4.0.*,!=4.1.0,\u003c4.4.0,\u003e=3.4.1-\u003eunsloth) (0.70.16)\n"}
+,{"stream_name":"stdout","time":149.557493335,"data":"Processing /kaggle/tmp/setup/wheels/fsspec-2025.9.0-py3-none-any.whl (from torch\u003e=2.4.0-\u003eunsloth)\n"}
+,{"stream_name":"stdout","time":149.582480623,"data":"Requirement already satisfied: starlette\u003e=0.40.0 in /usr/local/lib/python3.12/dist-packages (from fastapi\u003e=0.115.0-\u003efastapi[standard]\u003e=0.115.0-\u003evllm) (0.52.1)\n"}
+,{"stream_name":"stdout","time":149.584463226,"data":"Requirement already satisfied: typing-inspection\u003e=0.4.2 in /usr/local/lib/python3.12/dist-packages (from fastapi\u003e=0.115.0-\u003efastapi[standard]\u003e=0.115.0-\u003evllm) (0.4.2)\n"}
+,{"stream_name":"stdout","time":149.585107421,"data":"Requirement already satisfied: annotated-doc\u003e=0.0.2 in /usr/local/lib/python3.12/dist-packages (from fastapi\u003e=0.115.0-\u003efastapi[standard]\u003e=0.115.0-\u003evllm) (0.0.4)\n"}
+,{"stream_name":"stdout","time":149.59690759,"data":"Processing /kaggle/tmp/setup/wheels/fastapi_cli-0.0.20-py3-none-any.whl (from fastapi-cli[standard]\u003e=0.0.8; extra == \"standard\"-\u003efastapi[standard]\u003e=0.115.0-\u003evllm)\n"}
+,{"stream_name":"stdout","time":149.600217898,"data":"Requirement already satisfied: python-multipart\u003e=0.0.18 in /usr/local/lib/python3.12/dist-packages (from fastapi[standard]\u003e=0.115.0-\u003evllm) (0.0.22)\n"}
+,{"stream_name":"stdout","time":149.601487778,"data":"Requirement already satisfied: email-validator\u003e=2.0.0 in /usr/local/lib/python3.12/dist-packages (from fastapi[standard]\u003e=0.115.0-\u003evllm) (2.3.0)\n"}
+,{"stream_name":"stdout","time":149.602455711,"data":"Requirement already satisfied: uvicorn\u003e=0.12.0 in /usr/local/lib/python3.12/dist-packages (from uvicorn[standard]\u003e=0.12.0; extra == \"standard\"-\u003efastapi[standard]\u003e=0.115.0-\u003evllm) (0.41.0)\n"}
+,{"stream_name":"stdout","time":149.603656199,"data":"Requirement already satisfied: pydantic-settings\u003e=2.0.0 in /usr/local/lib/python3.12/dist-packages (from fastapi[standard]\u003e=0.115.0-\u003evllm) (2.13.1)\n"}
+,{"stream_name":"stdout","time":149.608937373,"data":"Processing /kaggle/tmp/setup/wheels/pydantic_extra_types-2.10.6-py3-none-any.whl (from fastapi[standard]\u003e=0.115.0-\u003evllm)\n"}
+,{"stream_name":"stdout","time":149.628765179,"data":"Requirement already satisfied: hf-xet\u003c2.0.0,\u003e=1.2.0 in /usr/local/lib/python3.12/dist-packages (from huggingface_hub\u003e=0.34.0-\u003eunsloth) (1.3.0)\n"}
+,{"stream_name":"stdout","time":149.630135419,"data":"Requirement already satisfied: shellingham in /usr/local/lib/python3.12/dist-packages (from huggingface_hub\u003e=0.34.0-\u003eunsloth) (1.5.4)\n"}
+,{"stream_name":"stdout","time":149.631731589,"data":"Requirement already satisfied: typer-slim in /usr/local/lib/python3.12/dist-packages (from huggingface_hub\u003e=0.34.0-\u003eunsloth) (0.24.0)\n"}
+,{"stream_name":"stdout","time":149.638484884,"data":"Requirement already satisfied: jsonschema\u003e=4.21.1 in /usr/local/lib/python3.12/dist-packages (from mistral_common\u003e=1.8.5-\u003emistral_common[image]\u003e=1.8.5-\u003evllm) (4.26.0)\n"}
+,{"stream_name":"stdout","time":149.653445206,"data":"Requirement already satisfied: jmespath in /usr/local/lib/python3.12/dist-packages (from model-hosting-container-standards\u003c1.0.0-\u003evllm) (1.1.0)\n"}
+,{"stream_name":"stdout","time":149.660055566,"data":"Processing /kaggle/tmp/setup/wheels/supervisor-4.3.0-py2.py3-none-any.whl (from model-hosting-container-standards\u003c1.0.0-\u003evllm)\n"}
+,{"stream_name":"stdout","time":149.705485196,"data":"Requirement already satisfied: annotated-types\u003e=0.6.0 in /usr/local/lib/python3.12/dist-packages (from pydantic\u003e=2.12.0-\u003evllm) (0.7.0)\n"}
+,{"stream_name":"stdout","time":149.70607448,"data":"Requirement already satisfied: pydantic-core==2.41.4 in /usr/local/lib/python3.12/dist-packages (from pydantic\u003e=2.12.0-\u003evllm) (2.41.4)\n"}
+,{"stream_name":"stdout","time":149.718346053,"data":"Requirement already satisfied: safetensors\u003e=0.4.3 in /usr/local/lib/python3.12/dist-packages (from accelerate\u003e=0.34.1-\u003eunsloth) (0.7.0)\n"}
+,{"stream_name":"stdout","time":149.718357047,"data":"Requirement already satisfied: pyarrow\u003e=21.0.0 in /usr/local/lib/python3.12/dist-packages (from datasets!=4.0.*,!=4.1.0,\u003c4.4.0,\u003e=3.4.1-\u003eunsloth) (23.0.1)\n"}
+,{"stream_name":"stdout","time":149.718359501,"data":"Processing /kaggle/tmp/setup/wheels/dill-0.4.0-py3-none-any.whl (from depyf==0.20.0-\u003evllm)\n"}
+,{"stream_name":"stdout","time":149.718361273,"data":"Requirement already satisfied: pandas in /usr/local/lib/python3.12/dist-packages (from datasets!=4.0.*,!=4.1.0,\u003c4.4.0,\u003e=3.4.1-\u003eunsloth) (2.3.3)\n"}
+,{"stream_name":"stdout","time":149.718362758,"data":"Requirement already satisfied: xxhash in /usr/local/lib/python3.12/dist-packages (from datasets!=4.0.*,!=4.1.0,\u003c4.4.0,\u003e=3.4.1-\u003eunsloth) (3.6.0)\n"}
+,{"stream_name":"stdout","time":149.718364313,"data":"Requirement already satisfied: multiprocess\u003c0.70.17 in /usr/local/lib/python3.12/dist-packages (from datasets!=4.0.*,!=4.1.0,\u003c4.4.0,\u003e=3.4.1-\u003eunsloth) (0.70.16)\n"}
+,{"stream_name":"stdout","time":149.718365899,"data":"Processing /kaggle/tmp/setup/wheels/fsspec-2025.9.0-py3-none-any.whl (from torch\u003e=2.4.0-\u003eunsloth)\n"}
+,{"stream_name":"stdout","time":149.718367497,"data":"Requirement already satisfied: starlette\u003e=0.40.0 in /usr/local/lib/python3.12/dist-packages (from fastapi\u003e=0.115.0-\u003efastapi[standard]\u003e=0.115.0-\u003evllm) (0.52.1)\n"}
+,{"stream_name":"stdout","time":149.718369182,"data":"Requirement already satisfied: typing-inspection\u003e=0.4.2 in /usr/local/lib/python3.12/dist-packages (from fastapi\u003e=0.115.0-\u003efastapi[standard]\u003e=0.115.0-\u003evllm) (0.4.2)\n"}
+,{"stream_name":"stdout","time":149.718370742,"data":"Requirement already satisfied: annotated-doc\u003e=0.0.2 in /usr/local/lib/python3.12/dist-packages (from fastapi\u003e=0.115.0-\u003efastapi[standard]\u003e=0.115.0-\u003evllm) (0.0.4)\n"}
+,{"stream_name":"stdout","time":149.718382451,"data":"Processing /kaggle/tmp/setup/wheels/fastapi_cli-0.0.20-py3-none-any.whl (from fastapi-cli[standard]\u003e=0.0.8; extra == \"standard\"-\u003efastapi[standard]\u003e=0.115.0-\u003evllm)\n"}
+,{"stream_name":"stdout","time":149.71838443,"data":"Requirement already satisfied: python-multipart\u003e=0.0.18 in /usr/local/lib/python3.12/dist-packages (from fastapi[standard]\u003e=0.115.0-\u003evllm) (0.0.22)\n"}
+,{"stream_name":"stdout","time":149.718385929,"data":"Requirement already satisfied: email-validator\u003e=2.0.0 in /usr/local/lib/python3.12/dist-packages (from fastapi[standard]\u003e=0.115.0-\u003evllm) (2.3.0)\n"}
+,{"stream_name":"stdout","time":149.718387757,"data":"Requirement already satisfied: uvicorn\u003e=0.12.0 in /usr/local/lib/python3.12/dist-packages (from uvicorn[standard]\u003e=0.12.0; extra == \"standard\"-\u003efastapi[standard]\u003e=0.115.0-\u003evllm) (0.41.0)\n"}
+,{"stream_name":"stdout","time":149.718389365,"data":"Requirement already satisfied: pydantic-settings\u003e=2.0.0 in /usr/local/lib/python3.12/dist-packages (from fastapi[standard]\u003e=0.115.0-\u003evllm) (2.13.1)\n"}
+,{"stream_name":"stdout","time":149.718390927,"data":"Processing /kaggle/tmp/setup/wheels/pydantic_extra_types-2.10.6-py3-none-any.whl (from fastapi[standard]\u003e=0.115.0-\u003evllm)\n"}
+,{"stream_name":"stdout","time":149.718392259,"data":"Requirement already satisfied: hf-xet\u003c2.0.0,\u003e=1.2.0 in /usr/local/lib/python3.12/dist-packages (from huggingface_hub\u003e=0.34.0-\u003eunsloth) (1.3.0)\n"}
+,{"stream_name":"stdout","time":149.718393739,"data":"Requirement already satisfied: shellingham in /usr/local/lib/python3.12/dist-packages (from huggingface_hub\u003e=0.34.0-\u003eunsloth) (1.5.4)\n"}
+,{"stream_name":"stdout","time":149.718395157,"data":"Requirement already satisfied: typer-slim in /usr/local/lib/python3.12/dist-packages (from huggingface_hub\u003e=0.34.0-\u003eunsloth) (0.24.0)\n"}
+,{"stream_name":"stdout","time":149.71839665,"data":"Requirement already satisfied: jsonschema\u003e=4.21.1 in /usr/local/lib/python3.12/dist-packages (from mistral_common\u003e=1.8.5-\u003emistral_common[image]\u003e=1.8.5-\u003evllm) (4.26.0)\n"}
+,{"stream_name":"stdout","time":149.718398202,"data":"Requirement already satisfied: jmespath in /usr/local/lib/python3.12/dist-packages (from model-hosting-container-standards\u003c1.0.0-\u003evllm) (1.1.0)\n"}
+,{"stream_name":"stdout","time":149.718399623,"data":"Processing /kaggle/tmp/setup/wheels/supervisor-4.3.0-py2.py3-none-any.whl (from model-hosting-container-standards\u003c1.0.0-\u003evllm)\n"}
+,{"stream_name":"stdout","time":149.718401294,"data":"Requirement already satisfied: annotated-types\u003e=0.6.0 in /usr/local/lib/python3.12/dist-packages (from pydantic\u003e=2.12.0-\u003evllm) (0.7.0)\n"}
+,{"stream_name":"stdout","time":149.71840288,"data":"Requirement already satisfied: pydantic-core==2.41.4 in /usr/local/lib/python3.12/dist-packages (from pydantic\u003e=2.12.0-\u003evllm) (2.41.4)\n"}
+,{"stream_name":"stdout","time":149.733474314,"data":"Requirement already satisfied: msgpack\u003c2.0.0,\u003e=1.0.0 in /usr/local/lib/python3.12/dist-packages (from ray\u003e=2.48.0-\u003eray[cgraph]\u003e=2.48.0-\u003evllm) (1.1.2)\n"}
+,{"stream_name":"stdout","time":149.758358314,"data":"Requirement already satisfied: cupy-cuda12x in /usr/local/lib/python3.12/dist-packages (from ray[cgraph]\u003e=2.48.0-\u003evllm) (14.0.1)\n"}
+,{"stream_name":"stdout","time":149.762098812,"data":"Requirement already satisfied: charset_normalizer\u003c4,\u003e=2 in /usr/local/lib/python3.12/dist-packages (from requests\u003e=2.26.0-\u003evllm) (3.4.4)\n"}
+,{"stream_name":"stdout","time":149.762805774,"data":"Requirement already satisfied: idna\u003c4,\u003e=2.5 in /usr/local/lib/python3.12/dist-packages (from requests\u003e=2.26.0-\u003evllm) (3.11)\n"}
+,{"stream_name":"stdout","time":149.763618199,"data":"Requirement already satisfied: urllib3\u003c3,\u003e=1.21.1 in /usr/local/lib/python3.12/dist-packages (from requests\u003e=2.26.0-\u003evllm) (2.5.0)\n"}
+,{"stream_name":"stdout","time":149.764302471,"data":"Requirement already satisfied: certifi\u003e=2017.4.17 in /usr/local/lib/python3.12/dist-packages (from requests\u003e=2.26.0-\u003evllm) (2026.1.4)\n"}
+,{"stream_name":"stdout","time":149.821992012,"data":"Processing /kaggle/tmp/setup/wheels/huggingface_hub-0.36.0-py3-none-any.whl (from unsloth)\n"}
+,{"stream_name":"stdout","time":149.86813851,"data":"Processing /kaggle/tmp/setup/wheels/torchao-0.15.0+cu128-cp310-abi3-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (from unsloth_zoo\u003e=2025.12.7-\u003eunsloth)\n"}
+,{"stream_name":"stdout","time":149.890863373,"data":"Processing /kaggle/tmp/setup/wheels/cut_cross_entropy-25.1.1-py3-none-any.whl (from unsloth_zoo\u003e=2025.12.7-\u003eunsloth)\n"}
+,{"stream_name":"stdout","time":149.901203544,"data":"Requirement already satisfied: aiohappyeyeballs\u003e=2.5.0 in /usr/local/lib/python3.12/dist-packages (from aiohttp-\u003evllm) (2.6.1)\n"}
+,{"stream_name":"stdout","time":149.901929658,"data":"Requirement already satisfied: aiosignal\u003e=1.4.0 in /usr/local/lib/python3.12/dist-packages (from aiohttp-\u003evllm) (1.4.0)\n"}
+,{"stream_name":"stdout","time":149.902752769,"data":"Requirement already satisfied: attrs\u003e=17.3.0 in /usr/local/lib/python3.12/dist-packages (from aiohttp-\u003evllm) (25.4.0)\n"}
+,{"stream_name":"stdout","time":149.903909369,"data":"Requirement already satisfied: frozenlist\u003e=1.1.1 in /usr/local/lib/python3.12/dist-packages (from aiohttp-\u003evllm) (1.8.0)\n"}
+,{"stream_name":"stdout","time":149.904649262,"data":"Requirement already satisfied: multidict\u003c7.0,\u003e=4.5 in /usr/local/lib/python3.12/dist-packages (from aiohttp-\u003evllm) (6.7.1)\n"}
+,{"stream_name":"stdout","time":149.905648157,"data":"Requirement already satisfied: propcache\u003e=0.2.0 in /usr/local/lib/python3.12/dist-packages (from aiohttp-\u003evllm) (0.4.1)\n"}
+,{"stream_name":"stdout","time":149.908103527,"data":"Requirement already satisfied: yarl\u003c2.0,\u003e=1.17.0 in /usr/local/lib/python3.12/dist-packages (from aiohttp-\u003evllm) (1.22.0)\n"}
+,{"stream_name":"stdout","time":149.926017296,"data":"Requirement already satisfied: importlib_metadata in /usr/local/lib/python3.12/dist-packages (from diffusers-\u003eunsloth) (8.7.1)\n"}
+,{"stream_name":"stdout","time":149.935293518,"data":"Requirement already satisfied: msgpack\u003c2.0.0,\u003e=1.0.0 in /usr/local/lib/python3.12/dist-packages (from ray\u003e=2.48.0-\u003eray[cgraph]\u003e=2.48.0-\u003evllm) (1.1.2)\n"}
+,{"stream_name":"stdout","time":149.935301642,"data":"Requirement already satisfied: cupy-cuda12x in /usr/local/lib/python3.12/dist-packages (from ray[cgraph]\u003e=2.48.0-\u003evllm) (14.0.1)\n"}
+,{"stream_name":"stdout","time":149.93530374,"data":"Requirement already satisfied: charset_normalizer\u003c4,\u003e=2 in /usr/local/lib/python3.12/dist-packages (from requests\u003e=2.26.0-\u003evllm) (3.4.4)\n"}
+,{"stream_name":"stdout","time":149.935305486,"data":"Requirement already satisfied: idna\u003c4,\u003e=2.5 in /usr/local/lib/python3.12/dist-packages (from requests\u003e=2.26.0-\u003evllm) (3.11)\n"}
+,{"stream_name":"stdout","time":149.935307212,"data":"Requirement already satisfied: urllib3\u003c3,\u003e=1.21.1 in /usr/local/lib/python3.12/dist-packages (from requests\u003e=2.26.0-\u003evllm) (2.5.0)\n"}
+,{"stream_name":"stdout","time":149.935308854,"data":"Requirement already satisfied: certifi\u003e=2017.4.17 in /usr/local/lib/python3.12/dist-packages (from requests\u003e=2.26.0-\u003evllm) (2026.1.4)\n"}
+,{"stream_name":"stdout","time":149.93531028,"data":"Processing /kaggle/tmp/setup/wheels/huggingface_hub-0.36.0-py3-none-any.whl (from unsloth)\n"}
+,{"stream_name":"stdout","time":149.935320343,"data":"Processing /kaggle/tmp/setup/wheels/torchao-0.15.0+cu128-cp310-abi3-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (from unsloth_zoo\u003e=2025.12.7-\u003eunsloth)\n"}
+,{"stream_name":"stdout","time":149.935322071,"data":"Processing /kaggle/tmp/setup/wheels/cut_cross_entropy-25.1.1-py3-none-any.whl (from unsloth_zoo\u003e=2025.12.7-\u003eunsloth)\n"}
+,{"stream_name":"stdout","time":149.935323493,"data":"Requirement already satisfied: aiohappyeyeballs\u003e=2.5.0 in /usr/local/lib/python3.12/dist-packages (from aiohttp-\u003evllm) (2.6.1)\n"}
+,{"stream_name":"stdout","time":149.935324935,"data":"Requirement already satisfied: aiosignal\u003e=1.4.0 in /usr/local/lib/python3.12/dist-packages (from aiohttp-\u003evllm) (1.4.0)\n"}
+,{"stream_name":"stdout","time":149.935326307,"data":"Requirement already satisfied: attrs\u003e=17.3.0 in /usr/local/lib/python3.12/dist-packages (from aiohttp-\u003evllm) (25.4.0)\n"}
+,{"stream_name":"stdout","time":149.935327823,"data":"Requirement already satisfied: frozenlist\u003e=1.1.1 in /usr/local/lib/python3.12/dist-packages (from aiohttp-\u003evllm) (1.8.0)\n"}
+,{"stream_name":"stdout","time":149.935329191,"data":"Requirement already satisfied: multidict\u003c7.0,\u003e=4.5 in /usr/local/lib/python3.12/dist-packages (from aiohttp-\u003evllm) (6.7.1)\n"}
+,{"stream_name":"stdout","time":149.935330629,"data":"Requirement already satisfied: propcache\u003e=0.2.0 in /usr/local/lib/python3.12/dist-packages (from aiohttp-\u003evllm) (0.4.1)\n"}
+,{"stream_name":"stdout","time":149.935332036,"data":"Requirement already satisfied: yarl\u003c2.0,\u003e=1.17.0 in /usr/local/lib/python3.12/dist-packages (from aiohttp-\u003evllm) (1.22.0)\n"}
+,{"stream_name":"stdout","time":149.935334058,"data":"Requirement already satisfied: importlib_metadata in /usr/local/lib/python3.12/dist-packages (from diffusers-\u003eunsloth) (8.7.1)\n"}
+,{"stream_name":"stdout","time":149.97226401,"data":"Requirement already satisfied: typeguard\u003e=4.0.0 in /usr/local/lib/python3.12/dist-packages (from tyro-\u003eunsloth) (4.5.1)\n"}
+,{"stream_name":"stdout","time":150.013067214,"data":"Requirement already satisfied: dnspython\u003e=2.0.0 in /usr/local/lib/python3.12/dist-packages (from email-validator\u003e=2.0.0-\u003efastapi[standard]\u003e=0.115.0-\u003evllm) (2.8.0)\n"}
+,{"stream_name":"stdout","time":150.017634729,"data":"Requirement already satisfied: typer\u003e=0.15.1 in /usr/local/lib/python3.12/dist-packages (from fastapi-cli\u003e=0.0.8-\u003efastapi-cli[standard]\u003e=0.0.8; extra == \"standard\"-\u003efastapi[standard]\u003e=0.115.0-\u003evllm) (0.24.1)\n"}
+,{"stream_name":"stdout","time":150.02359937,"data":"Processing /kaggle/tmp/setup/wheels/rich_toolkit-0.17.1-py3-none-any.whl (from fastapi-cli\u003e=0.0.8-\u003efastapi-cli[standard]\u003e=0.0.8; extra == \"standard\"-\u003efastapi[standard]\u003e=0.115.0-\u003evllm)\n"}
+,{"stream_name":"stdout","time":150.035162855,"data":"Processing /kaggle/tmp/setup/wheels/fastapi_cloud_cli-0.8.0-py3-none-any.whl (from fastapi-cli[standard]\u003e=0.0.8; extra == \"standard\"-\u003efastapi[standard]\u003e=0.115.0-\u003evllm)\n"}
+,{"stream_name":"stdout","time":150.062505115,"data":"Requirement already satisfied: httpcore==1.* in /usr/local/lib/python3.12/dist-packages (from httpx\u003c1,\u003e=0.25.0-\u003eanthropic==0.71.0-\u003evllm) (1.0.9)\n"}
+,{"stream_name":"stdout","time":150.067331863,"data":"Requirement already satisfied: h11\u003e=0.16 in /usr/local/lib/python3.12/dist-packages (from httpcore==1.*-\u003ehttpx\u003c1,\u003e=0.25.0-\u003eanthropic==0.71.0-\u003evllm) (0.16.0)\n"}
+,{"stream_name":"stdout","time":150.076292007,"data":"Requirement already satisfied: MarkupSafe\u003e=2.0 in /usr/local/lib/python3.12/dist-packages (from jinja2-\u003etorch\u003e=2.4.0-\u003eunsloth) (3.0.3)\n"}
+,{"stream_name":"stdout","time":150.083816089,"data":"Requirement already satisfied: jsonschema-specifications\u003e=2023.03.6 in /usr/local/lib/python3.12/dist-packages (from jsonschema\u003e=4.21.1-\u003emistral_common\u003e=1.8.5-\u003emistral_common[image]\u003e=1.8.5-\u003evllm) (2025.9.1)\n"}
+,{"stream_name":"stdout","time":150.084529118,"data":"Requirement already satisfied: referencing\u003e=0.28.4 in /usr/local/lib/python3.12/dist-packages (from jsonschema\u003e=4.21.1-\u003emistral_common\u003e=1.8.5-\u003emistral_common[image]\u003e=1.8.5-\u003evllm) (0.37.0)\n"}
+,{"stream_name":"stdout","time":150.085201781,"data":"Requirement already satisfied: rpds-py\u003e=0.25.0 in /usr/local/lib/python3.12/dist-packages (from jsonschema\u003e=4.21.1-\u003emistral_common\u003e=1.8.5-\u003emistral_common[image]\u003e=1.8.5-\u003evllm) (0.30.0)\n"}
+,{"stream_name":"stdout","time":150.10943835,"data":"Requirement already satisfied: cuda-python\u003e=12.8 in /usr/local/lib/python3.12/dist-packages (from nvidia-cutlass-dsl\u003e=4.2.1-\u003eflashinfer-python==0.5.2-\u003evllm) (12.9.4)\n"}
+,{"stream_name":"stdout","time":150.130988462,"data":"Processing /kaggle/tmp/setup/wheels/pycountry-24.6.1-py3-none-any.whl (from pydantic-extra-types[pycountry]\u003e=2.10.5-\u003emistral_common\u003e=1.8.5-\u003emistral_common[image]\u003e=1.8.5-\u003evllm)\n"}
+,{"stream_name":"stdout","time":150.145371365,"data":"Requirement already satisfied: python-dotenv\u003e=0.21.0 in /usr/local/lib/python3.12/dist-packages (from pydantic-settings\u003e=2.0.0-\u003efastapi[standard]\u003e=0.115.0-\u003evllm) (1.2.1)\n"}
+,{"stream_name":"stdout","time":150.162876182,"data":"Requirement already satisfied: mpmath\u003c1.4,\u003e=1.1.0 in /usr/local/lib/python3.12/dist-packages (from sympy\u003e=1.13.3-\u003etorch\u003e=2.4.0-\u003eunsloth) (1.3.0)\n"}
+,{"stream_name":"stdout","time":150.173928444,"data":"Requirement already satisfied: typeguard\u003e=4.0.0 in /usr/local/lib/python3.12/dist-packages (from tyro-\u003eunsloth) (4.5.1)\n"}
+,{"stream_name":"stdout","time":150.173934944,"data":"Requirement already satisfied: dnspython\u003e=2.0.0 in /usr/local/lib/python3.12/dist-packages (from email-validator\u003e=2.0.0-\u003efastapi[standard]\u003e=0.115.0-\u003evllm) (2.8.0)\n"}
+,{"stream_name":"stdout","time":150.173937065,"data":"Requirement already satisfied: typer\u003e=0.15.1 in /usr/local/lib/python3.12/dist-packages (from fastapi-cli\u003e=0.0.8-\u003efastapi-cli[standard]\u003e=0.0.8; extra == \"standard\"-\u003efastapi[standard]\u003e=0.115.0-\u003evllm) (0.24.1)\n"}
+,{"stream_name":"stdout","time":150.173939184,"data":"Processing /kaggle/tmp/setup/wheels/rich_toolkit-0.17.1-py3-none-any.whl (from fastapi-cli\u003e=0.0.8-\u003efastapi-cli[standard]\u003e=0.0.8; extra == \"standard\"-\u003efastapi[standard]\u003e=0.115.0-\u003evllm)\n"}
+,{"stream_name":"stdout","time":150.173940746,"data":"Processing /kaggle/tmp/setup/wheels/fastapi_cloud_cli-0.8.0-py3-none-any.whl (from fastapi-cli[standard]\u003e=0.0.8; extra == \"standard\"-\u003efastapi[standard]\u003e=0.115.0-\u003evllm)\n"}
+,{"stream_name":"stdout","time":150.173942219,"data":"Requirement already satisfied: httpcore==1.* in /usr/local/lib/python3.12/dist-packages (from httpx\u003c1,\u003e=0.25.0-\u003eanthropic==0.71.0-\u003evllm) (1.0.9)\n"}
+,{"stream_name":"stdout","time":150.173943814,"data":"Requirement already satisfied: h11\u003e=0.16 in /usr/local/lib/python3.12/dist-packages (from httpcore==1.*-\u003ehttpx\u003c1,\u003e=0.25.0-\u003eanthropic==0.71.0-\u003evllm) (0.16.0)\n"}
+,{"stream_name":"stdout","time":150.173945363,"data":"Requirement already satisfied: MarkupSafe\u003e=2.0 in /usr/local/lib/python3.12/dist-packages (from jinja2-\u003etorch\u003e=2.4.0-\u003eunsloth) (3.0.3)\n"}
+,{"stream_name":"stdout","time":150.173946728,"data":"Requirement already satisfied: jsonschema-specifications\u003e=2023.03.6 in /usr/local/lib/python3.12/dist-packages (from jsonschema\u003e=4.21.1-\u003emistral_common\u003e=1.8.5-\u003emistral_common[image]\u003e=1.8.5-\u003evllm) (2025.9.1)\n"}
+,{"stream_name":"stdout","time":150.173956043,"data":"Requirement already satisfied: referencing\u003e=0.28.4 in /usr/local/lib/python3.12/dist-packages (from jsonschema\u003e=4.21.1-\u003emistral_common\u003e=1.8.5-\u003emistral_common[image]\u003e=1.8.5-\u003evllm) (0.37.0)\n"}
+,{"stream_name":"stdout","time":150.173957732,"data":"Requirement already satisfied: rpds-py\u003e=0.25.0 in /usr/local/lib/python3.12/dist-packages (from jsonschema\u003e=4.21.1-\u003emistral_common\u003e=1.8.5-\u003emistral_common[image]\u003e=1.8.5-\u003evllm) (0.30.0)\n"}
+,{"stream_name":"stdout","time":150.173959149,"data":"Requirement already satisfied: cuda-python\u003e=12.8 in /usr/local/lib/python3.12/dist-packages (from nvidia-cutlass-dsl\u003e=4.2.1-\u003eflashinfer-python==0.5.2-\u003evllm) (12.9.4)\n"}
+,{"stream_name":"stdout","time":150.173960834,"data":"Processing /kaggle/tmp/setup/wheels/pycountry-24.6.1-py3-none-any.whl (from pydantic-extra-types[pycountry]\u003e=2.10.5-\u003emistral_common\u003e=1.8.5-\u003emistral_common[image]\u003e=1.8.5-\u003evllm)\n"}
+,{"stream_name":"stdout","time":150.173962302,"data":"Requirement already satisfied: python-dotenv\u003e=0.21.0 in /usr/local/lib/python3.12/dist-packages (from pydantic-settings\u003e=2.0.0-\u003efastapi[standard]\u003e=0.115.0-\u003evllm) (1.2.1)\n"}
+,{"stream_name":"stdout","time":150.173963901,"data":"Requirement already satisfied: mpmath\u003c1.4,\u003e=1.1.0 in /usr/local/lib/python3.12/dist-packages (from sympy\u003e=1.13.3-\u003etorch\u003e=2.4.0-\u003eunsloth) (1.3.0)\n"}
+,{"stream_name":"stdout","time":150.184640295,"data":"Requirement already satisfied: httptools\u003e=0.6.3 in /usr/local/lib/python3.12/dist-packages (from uvicorn[standard]\u003e=0.12.0; extra == \"standard\"-\u003efastapi[standard]\u003e=0.115.0-\u003evllm) (0.7.1)\n"}
+,{"stream_name":"stdout","time":150.186352681,"data":"Requirement already satisfied: uvloop\u003e=0.15.1 in /usr/local/lib/python3.12/dist-packages (from uvicorn[standard]\u003e=0.12.0; extra == \"standard\"-\u003efastapi[standard]\u003e=0.115.0-\u003evllm) (0.22.1)\n"}
+,{"stream_name":"stdout","time":150.187485215,"data":"Requirement already satisfied: websockets\u003e=10.4 in /usr/local/lib/python3.12/dist-packages (from uvicorn[standard]\u003e=0.12.0; extra == \"standard\"-\u003efastapi[standard]\u003e=0.115.0-\u003evllm) (15.0.1)\n"}
+,{"stream_name":"stdout","time":150.202599496,"data":"Requirement already satisfied: cuda-pathfinder==1.*,\u003e=1.3.3 in /usr/local/lib/python3.12/dist-packages (from cupy-cuda12x-\u003eray[cgraph]\u003e=2.48.0-\u003evllm) (1.3.5)\n"}
+,{"stream_name":"stdout","time":150.215157749,"data":"Requirement already satisfied: zipp\u003e=3.20 in /usr/local/lib/python3.12/dist-packages (from importlib_metadata-\u003ediffusers-\u003eunsloth) (3.23.0)\n"}
+,{"stream_name":"stdout","time":150.250579902,"data":"Requirement already satisfied: python-dateutil\u003e=2.8.2 in /usr/local/lib/python3.12/dist-packages (from pandas-\u003edatasets!=4.0.*,!=4.1.0,\u003c4.4.0,\u003e=3.4.1-\u003eunsloth) (2.9.0.post0)\n"}
+,{"stream_name":"stdout","time":150.251342047,"data":"Requirement already satisfied: pytz\u003e=2020.1 in /usr/local/lib/python3.12/dist-packages (from pandas-\u003edatasets!=4.0.*,!=4.1.0,\u003c4.4.0,\u003e=3.4.1-\u003eunsloth) (2025.2)\n"}
+,{"stream_name":"stdout","time":150.252024881,"data":"Requirement already satisfied: tzdata\u003e=2022.7 in /usr/local/lib/python3.12/dist-packages (from pandas-\u003edatasets!=4.0.*,!=4.1.0,\u003c4.4.0,\u003e=3.4.1-\u003eunsloth) (2025.3)\n"}
+,{"stream_name":"stdout","time":150.267808351,"data":"Requirement already satisfied: cuda-bindings~=12.9.4 in /usr/local/lib/python3.12/dist-packages (from cuda-python\u003e=12.8-\u003envidia-cutlass-dsl\u003e=4.2.1-\u003eflashinfer-python==0.5.2-\u003evllm) (12.9.4)\n"}
+,{"stream_name":"stdout","time":150.281307396,"data":"Processing /kaggle/tmp/setup/wheels/rignore-0.7.6-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (from fastapi-cloud-cli\u003e=0.1.1-\u003efastapi-cli[standard]\u003e=0.0.8; extra == \"standard\"-\u003efastapi[standard]\u003e=0.115.0-\u003evllm)\n"}
+,{"stream_name":"stdout","time":150.286853822,"data":"Requirement already satisfied: sentry-sdk\u003e=2.20.0 in /usr/local/lib/python3.12/dist-packages (from fastapi-cloud-cli\u003e=0.1.1-\u003efastapi-cli[standard]\u003e=0.0.8; extra == \"standard\"-\u003efastapi[standard]\u003e=0.115.0-\u003evllm) (2.53.0)\n"}
+,{"stream_name":"stdout","time":150.292069466,"data":"Processing /kaggle/tmp/setup/wheels/fastar-0.8.0-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (from fastapi-cloud-cli\u003e=0.1.1-\u003efastapi-cli[standard]\u003e=0.0.8; extra == \"standard\"-\u003efastapi[standard]\u003e=0.115.0-\u003evllm)\n"}
+,{"stream_name":"stdout","time":150.332231265,"data":"Requirement already satisfied: rich\u003e=13.7.1 in /usr/local/lib/python3.12/dist-packages (from rich-toolkit\u003e=0.14.8-\u003efastapi-cli\u003e=0.0.8-\u003efastapi-cli[standard]\u003e=0.0.8; extra == \"standard\"-\u003efastapi[standard]\u003e=0.115.0-\u003evllm) (13.9.4)\n"}
+,{"stream_name":"stdout","time":150.371463601,"data":"Requirement already satisfied: markdown-it-py\u003e=2.2.0 in /usr/local/lib/python3.12/dist-packages (from rich\u003e=13.7.1-\u003erich-toolkit\u003e=0.14.8-\u003efastapi-cli\u003e=0.0.8-\u003efastapi-cli[standard]\u003e=0.0.8; extra == \"standard\"-\u003efastapi[standard]\u003e=0.115.0-\u003evllm) (4.0.0)\n"}
+,{"stream_name":"stdout","time":150.372077936,"data":"Requirement already satisfied: pygments\u003c3.0.0,\u003e=2.13.0 in /usr/local/lib/python3.12/dist-packages (from rich\u003e=13.7.1-\u003erich-toolkit\u003e=0.14.8-\u003efastapi-cli\u003e=0.0.8-\u003efastapi-cli[standard]\u003e=0.0.8; extra == \"standard\"-\u003efastapi[standard]\u003e=0.115.0-\u003evllm) (2.19.2)\n"}
+,{"stream_name":"stdout","time":150.386731655,"data":"Requirement already satisfied: httptools\u003e=0.6.3 in /usr/local/lib/python3.12/dist-packages (from uvicorn[standard]\u003e=0.12.0; extra == \"standard\"-\u003efastapi[standard]\u003e=0.115.0-\u003evllm) (0.7.1)\n"}
+,{"stream_name":"stdout","time":150.38673683,"data":"Requirement already satisfied: uvloop\u003e=0.15.1 in /usr/local/lib/python3.12/dist-packages (from uvicorn[standard]\u003e=0.12.0; extra == \"standard\"-\u003efastapi[standard]\u003e=0.115.0-\u003evllm) (0.22.1)\n"}
+,{"stream_name":"stdout","time":150.386738806,"data":"Requirement already satisfied: websockets\u003e=10.4 in /usr/local/lib/python3.12/dist-packages (from uvicorn[standard]\u003e=0.12.0; extra == \"standard\"-\u003efastapi[standard]\u003e=0.115.0-\u003evllm) (15.0.1)\n"}
+,{"stream_name":"stdout","time":150.386740732,"data":"Requirement already satisfied: cuda-pathfinder==1.*,\u003e=1.3.3 in /usr/local/lib/python3.12/dist-packages (from cupy-cuda12x-\u003eray[cgraph]\u003e=2.48.0-\u003evllm) (1.3.5)\n"}
+,{"stream_name":"stdout","time":150.386742335,"data":"Requirement already satisfied: zipp\u003e=3.20 in /usr/local/lib/python3.12/dist-packages (from importlib_metadata-\u003ediffusers-\u003eunsloth) (3.23.0)\n"}
+,{"stream_name":"stdout","time":150.386744158,"data":"Requirement already satisfied: python-dateutil\u003e=2.8.2 in /usr/local/lib/python3.12/dist-packages (from pandas-\u003edatasets!=4.0.*,!=4.1.0,\u003c4.4.0,\u003e=3.4.1-\u003eunsloth) (2.9.0.post0)\n"}
+,{"stream_name":"stdout","time":150.386745896,"data":"Requirement already satisfied: pytz\u003e=2020.1 in /usr/local/lib/python3.12/dist-packages (from pandas-\u003edatasets!=4.0.*,!=4.1.0,\u003c4.4.0,\u003e=3.4.1-\u003eunsloth) (2025.2)\n"}
+,{"stream_name":"stdout","time":150.386756802,"data":"Requirement already satisfied: tzdata\u003e=2022.7 in /usr/local/lib/python3.12/dist-packages (from pandas-\u003edatasets!=4.0.*,!=4.1.0,\u003c4.4.0,\u003e=3.4.1-\u003eunsloth) (2025.3)\n"}
+,{"stream_name":"stdout","time":150.386758441,"data":"Requirement already satisfied: cuda-bindings~=12.9.4 in /usr/local/lib/python3.12/dist-packages (from cuda-python\u003e=12.8-\u003envidia-cutlass-dsl\u003e=4.2.1-\u003eflashinfer-python==0.5.2-\u003evllm) (12.9.4)\n"}
+,{"stream_name":"stdout","time":150.386760358,"data":"Processing /kaggle/tmp/setup/wheels/rignore-0.7.6-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (from fastapi-cloud-cli\u003e=0.1.1-\u003efastapi-cli[standard]\u003e=0.0.8; extra == \"standard\"-\u003efastapi[standard]\u003e=0.115.0-\u003evllm)\n"}
+,{"stream_name":"stdout","time":150.386762123,"data":"Requirement already satisfied: sentry-sdk\u003e=2.20.0 in /usr/local/lib/python3.12/dist-packages (from fastapi-cloud-cli\u003e=0.1.1-\u003efastapi-cli[standard]\u003e=0.0.8; extra == \"standard\"-\u003efastapi[standard]\u003e=0.115.0-\u003evllm) (2.53.0)\n"}
+,{"stream_name":"stdout","time":150.386764472,"data":"Processing /kaggle/tmp/setup/wheels/fastar-0.8.0-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (from fastapi-cloud-cli\u003e=0.1.1-\u003efastapi-cli[standard]\u003e=0.0.8; extra == \"standard\"-\u003efastapi[standard]\u003e=0.115.0-\u003evllm)\n"}
+,{"stream_name":"stdout","time":150.386766207,"data":"Requirement already satisfied: rich\u003e=13.7.1 in /usr/local/lib/python3.12/dist-packages (from rich-toolkit\u003e=0.14.8-\u003efastapi-cli\u003e=0.0.8-\u003efastapi-cli[standard]\u003e=0.0.8; extra == \"standard\"-\u003efastapi[standard]\u003e=0.115.0-\u003evllm) (13.9.4)\n"}
+,{"stream_name":"stdout","time":150.386768108,"data":"Requirement already satisfied: markdown-it-py\u003e=2.2.0 in /usr/local/lib/python3.12/dist-packages (from rich\u003e=13.7.1-\u003erich-toolkit\u003e=0.14.8-\u003efastapi-cli\u003e=0.0.8-\u003efastapi-cli[standard]\u003e=0.0.8; extra == \"standard\"-\u003efastapi[standard]\u003e=0.115.0-\u003evllm) (4.0.0)\n"}
+,{"stream_name":"stdout","time":150.386769987,"data":"Requirement already satisfied: pygments\u003c3.0.0,\u003e=2.13.0 in /usr/local/lib/python3.12/dist-packages (from rich\u003e=13.7.1-\u003erich-toolkit\u003e=0.14.8-\u003efastapi-cli\u003e=0.0.8-\u003efastapi-cli[standard]\u003e=0.0.8; extra == \"standard\"-\u003efastapi[standard]\u003e=0.115.0-\u003evllm) (2.19.2)\n"}
+,{"stream_name":"stdout","time":150.391981842,"data":"Requirement already satisfied: mdurl~=0.1 in /usr/local/lib/python3.12/dist-packages (from markdown-it-py\u003e=2.2.0-\u003erich\u003e=13.7.1-\u003erich-toolkit\u003e=0.14.8-\u003efastapi-cli\u003e=0.0.8-\u003efastapi-cli[standard]\u003e=0.0.8; extra == \"standard\"-\u003efastapi[standard]\u003e=0.115.0-\u003evllm) (0.1.2)\n"}
+,{"stream_name":"stdout","time":150.593975163,"data":"Requirement already satisfied: mdurl~=0.1 in /usr/local/lib/python3.12/dist-packages (from markdown-it-py\u003e=2.2.0-\u003erich\u003e=13.7.1-\u003erich-toolkit\u003e=0.14.8-\u003efastapi-cli\u003e=0.0.8-\u003efastapi-cli[standard]\u003e=0.0.8; extra == \"standard\"-\u003efastapi[standard]\u003e=0.115.0-\u003evllm) (0.1.2)\n"}
+,{"stream_name":"stdout","time":152.03246141,"data":"Installing collected packages: torchao, supervisor, triton, setuptools, setproctitle, rignore, pycountry, pybase64, partial-json-parser, outlines_core, nvidia-nvshmem-cu12, nvidia-cudnn-frontend, msgspec, loguru, llvmlite, llguidance, lark, interegular, hf_transfer, gguf, fsspec, fastar, diskcache, dill, cbor2, astor, apache-tvm-ffi, tyro, numba, huggingface_hub, depyf, torch, rich-toolkit, pydantic-extra-types, prometheus-fastapi-instrumentator, openai_harmony, nvidia-cutlass-dsl, lm-format-enforcer, anthropic, xformers, transformers, torchvision, torchaudio, model-hosting-container-standards, flashinfer-python, fastapi-cloud-cli, fastapi-cli, datasets, cut_cross_entropy, bitsandbytes, xgrammar, trl, mistral_common, compressed-tensors, unsloth_zoo, unsloth, vllm\n"}
+,{"stream_name":"stdout","time":152.032496994,"data":"  Attempting uninstall: torchao\n"}
+,{"stream_name":"stdout","time":152.107813986,"data":"    Found existing installation: torchao 0.10.0\n"}
+,{"stream_name":"stdout","time":152.125307236,"data":"    Uninstalling torchao-0.10.0:\n"}
+,{"stream_name":"stdout","time":152.234499487,"data":"Installing collected packages: torchao, supervisor, triton, setuptools, setproctitle, rignore, pycountry, pybase64, partial-json-parser, outlines_core, nvidia-nvshmem-cu12, nvidia-cudnn-frontend, msgspec, loguru, llvmlite, llguidance, lark, interegular, hf_transfer, gguf, fsspec, fastar, diskcache, dill, cbor2, astor, apache-tvm-ffi, tyro, numba, huggingface_hub, depyf, torch, rich-toolkit, pydantic-extra-types, prometheus-fastapi-instrumentator, openai_harmony, nvidia-cutlass-dsl, lm-format-enforcer, anthropic, xformers, transformers, torchvision, torchaudio, model-hosting-container-standards, flashinfer-python, fastapi-cloud-cli, fastapi-cli, datasets, cut_cross_entropy, bitsandbytes, xgrammar, trl, mistral_common, compressed-tensors, unsloth_zoo, unsloth, vllm\n"}
+,{"stream_name":"stdout","time":152.234520631,"data":"  Attempting uninstall: torchao\n"}
+,{"stream_name":"stdout","time":152.234523205,"data":"    Found existing installation: torchao 0.10.0\n"}
+,{"stream_name":"stdout","time":152.234524981,"data":"    Uninstalling torchao-0.10.0:\n"}
+,{"stream_name":"stdout","time":152.695279295,"data":"      Successfully uninstalled torchao-0.10.0\n"}
+,{"stream_name":"stdout","time":152.897526224,"data":"      Successfully uninstalled torchao-0.10.0\n"}
+,{"stream_name":"stdout","time":153.654276358,"data":"  Attempting uninstall: triton\n"}
+,{"stream_name":"stdout","time":153.803905213,"data":"    Found existing installation: triton 3.6.0\n"}
+,{"stream_name":"stdout","time":153.818252269,"data":"    Uninstalling triton-3.6.0:\n"}
+,{"stream_name":"stdout","time":153.85632066,"data":"  Attempting uninstall: triton\n"}
+,{"stream_name":"stdout","time":153.856335505,"data":"    Found existing installation: triton 3.6.0\n"}
+,{"stream_name":"stdout","time":153.856337884,"data":"    Uninstalling triton-3.6.0:\n"}
+,{"stream_name":"stdout","time":160.30301096,"data":"      Successfully uninstalled triton-3.6.0\n"}
+,{"stream_name":"stdout","time":160.505160258,"data":"      Successfully uninstalled triton-3.6.0\n"}
+,{"stream_name":"stdout","time":165.32375475,"data":"  Attempting uninstall: setuptools\n"}
+,{"stream_name":"stdout","time":165.342557288,"data":"    Found existing installation: setuptools 75.2.0\n"}
+,{"stream_name":"stdout","time":165.366497135,"data":"    Uninstalling setuptools-75.2.0:\n"}
+,{"stream_name":"stdout","time":165.526212249,"data":"  Attempting uninstall: setuptools\n"}
+,{"stream_name":"stdout","time":165.52623653,"data":"    Found existing installation: setuptools 75.2.0\n"}
+,{"stream_name":"stdout","time":165.526238869,"data":"    Uninstalling setuptools-75.2.0:\n"}
+,{"stream_name":"stdout","time":166.983923072,"data":"      Successfully uninstalled setuptools-75.2.0\n"}
+,{"stream_name":"stdout","time":167.186009042,"data":"      Successfully uninstalled setuptools-75.2.0\n"}
+,{"stream_name":"stdout","time":169.640369102,"data":"  Attempting uninstall: nvidia-nvshmem-cu12\n"}
+,{"stream_name":"stdout","time":169.832693112,"data":"    Found existing installation: nvidia-nvshmem-cu12 3.4.5\n"}
+,{"stream_name":"stdout","time":169.836907017,"data":"    Uninstalling nvidia-nvshmem-cu12-3.4.5:\n"}
+,{"stream_name":"stdout","time":169.842074418,"data":"  Attempting uninstall: nvidia-nvshmem-cu12\n"}
+,{"stream_name":"stdout","time":169.842087335,"data":"    Found existing installation: nvidia-nvshmem-cu12 3.4.5\n"}
+,{"stream_name":"stdout","time":169.842088797,"data":"    Uninstalling nvidia-nvshmem-cu12-3.4.5:\n"}
+,{"stream_name":"stdout","time":172.236742954,"data":"      Successfully uninstalled nvidia-nvshmem-cu12-3.4.5\n"}
+,{"stream_name":"stdout","time":172.438887134,"data":"      Successfully uninstalled nvidia-nvshmem-cu12-3.4.5\n"}
+,{"stream_name":"stdout","time":174.88269554,"data":"  Attempting uninstall: llvmlite\n"}
+,{"stream_name":"stdout","time":175.07723747,"data":"    Found existing installation: llvmlite 0.43.0\n"}
+,{"stream_name":"stdout","time":175.083545508,"data":"    Uninstalling llvmlite-0.43.0:\n"}
+,{"stream_name":"stdout","time":175.084694206,"data":"  Attempting uninstall: llvmlite\n"}
+,{"stream_name":"stdout","time":175.08470038,"data":"    Found existing installation: llvmlite 0.43.0\n"}
+,{"stream_name":"stdout","time":175.285927361,"data":"    Uninstalling llvmlite-0.43.0:\n"}
+,{"stream_name":"stdout","time":176.106728051,"data":"      Successfully uninstalled llvmlite-0.43.0\n"}
+,{"stream_name":"stdout","time":176.30887349,"data":"      Successfully uninstalled llvmlite-0.43.0\n"}
+,{"stream_name":"stdout","time":177.003998494,"data":"  Attempting uninstall: lark\n"}
+,{"stream_name":"stdout","time":177.158391388,"data":"    Found existing installation: lark 1.3.1\n"}
+,{"stream_name":"stdout","time":177.16283922,"data":"    Uninstalling lark-1.3.1:\n"}
+,{"stream_name":"stdout","time":177.206120073,"data":"  Attempting uninstall: lark\n"}
+,{"stream_name":"stdout","time":177.206136583,"data":"    Found existing installation: lark 1.3.1\n"}
+,{"stream_name":"stdout","time":177.206139083,"data":"    Uninstalling lark-1.3.1:\n"}
+,{"stream_name":"stdout","time":177.211515508,"data":"      Successfully uninstalled lark-1.3.1\n"}
+,{"stream_name":"stdout","time":177.418379751,"data":"      Successfully uninstalled lark-1.3.1\n"}
+,{"stream_name":"stdout","time":177.46707744,"data":"  Attempting uninstall: fsspec\n"}
+,{"stream_name":"stdout","time":177.51295635,"data":"    Found existing installation: fsspec 2026.2.0\n"}
+,{"stream_name":"stdout","time":177.51792915,"data":"    Uninstalling fsspec-2026.2.0:\n"}
+,{"stream_name":"stdout","time":177.563241776,"data":"      Successfully uninstalled fsspec-2026.2.0\n"}
+,{"stream_name":"stdout","time":177.669323311,"data":"  Attempting uninstall: fsspec\n"}
+,{"stream_name":"stdout","time":177.669327807,"data":"    Found existing installation: fsspec 2026.2.0\n"}
+,{"stream_name":"stdout","time":177.66932959,"data":"    Uninstalling fsspec-2026.2.0:\n"}
+,{"stream_name":"stdout","time":177.669331416,"data":"      Successfully uninstalled fsspec-2026.2.0\n"}
+,{"stream_name":"stdout","time":177.753289532,"data":"  Attempting uninstall: dill\n"}
+,{"stream_name":"stdout","time":177.823117298,"data":"    Found existing installation: dill 0.4.1\n"}
+,{"stream_name":"stdout","time":177.827726833,"data":"    Uninstalling dill-0.4.1:\n"}
+,{"stream_name":"stdout","time":177.953912,"data":"      Successfully uninstalled dill-0.4.1\n"}
+,{"stream_name":"stdout","time":177.954952517,"data":"  Attempting uninstall: dill\n"}
+,{"stream_name":"stdout","time":177.954957014,"data":"    Found existing installation: dill 0.4.1\n"}
+,{"stream_name":"stdout","time":177.954959038,"data":"    Uninstalling dill-0.4.1:\n"}
+,{"stream_name":"stdout","time":178.155958834,"data":"      Successfully uninstalled dill-0.4.1\n"}
+,{"stream_name":"stdout","time":178.290906164,"data":"  Attempting uninstall: numba\n"}
+,{"stream_name":"stdout","time":178.475234652,"data":"    Found existing installation: numba 0.60.0\n"}
+,{"stream_name":"stdout","time":178.492871192,"data":"  Attempting uninstall: numba\n"}
+,{"stream_name":"stdout","time":178.492875558,"data":"    Found existing installation: numba 0.60.0\n"}
+,{"stream_name":"stdout","time":178.506774052,"data":"    Uninstalling numba-0.60.0:\n"}
+,{"stream_name":"stdout","time":178.708515818,"data":"    Uninstalling numba-0.60.0:\n"}
+,{"stream_name":"stdout","time":179.340961285,"data":"      Successfully uninstalled numba-0.60.0\n"}
+,{"stream_name":"stdout","time":179.542648804,"data":"      Successfully uninstalled numba-0.60.0\n"}
+,{"stream_name":"stdout","time":181.253537465,"data":"  Attempting uninstall: huggingface_hub\n"}
+,{"stream_name":"stdout","time":181.354681964,"data":"    Found existing installation: huggingface_hub 1.4.1\n"}
+,{"stream_name":"stdout","time":181.365079043,"data":"    Uninstalling huggingface_hub-1.4.1:\n"}
+,{"stream_name":"stdout","time":181.455746275,"data":"  Attempting uninstall: huggingface_hub\n"}
+,{"stream_name":"stdout","time":181.455764434,"data":"    Found existing installation: huggingface_hub 1.4.1\n"}
+,{"stream_name":"stdout","time":181.455766634,"data":"    Uninstalling huggingface_hub-1.4.1:\n"}
+,{"stream_name":"stdout","time":181.558285738,"data":"      Successfully uninstalled huggingface_hub-1.4.1\n"}
+,{"stream_name":"stdout","time":181.760382934,"data":"      Successfully uninstalled huggingface_hub-1.4.1\n"}
+,{"stream_name":"stdout","time":181.843319475,"data":"  Attempting uninstall: torch\n"}
+,{"stream_name":"stdout","time":182.034593917,"data":"    Found existing installation: torch 2.10.0+cu128\n"}
+,{"stream_name":"stdout","time":182.044441893,"data":"  Attempting uninstall: torch\n"}
+,{"stream_name":"stdout","time":182.04444635,"data":"    Found existing installation: torch 2.10.0+cu128\n"}
+,{"stream_name":"stdout","time":182.311937432,"data":"    Uninstalling torch-2.10.0+cu128:\n"}
+,{"stream_name":"stdout","time":182.514327143,"data":"    Uninstalling torch-2.10.0+cu128:\n"}
+,{"stream_name":"stdout","time":212.542821174,"data":"      Successfully uninstalled torch-2.10.0+cu128\n"}
+,{"stream_name":"stdout","time":212.749779381,"data":"      Successfully uninstalled torch-2.10.0+cu128\n"}
+,{"stream_name":"stdout","time":234.792893773,"data":"  Attempting uninstall: transformers\n"}
+,{"stream_name":"stdout","time":234.981954199,"data":"    Found existing installation: transformers 5.0.0\n"}
+,{"stream_name":"stdout","time":234.994745729,"data":"  Attempting uninstall: transformers\n"}
+,{"stream_name":"stdout","time":234.994763557,"data":"    Found existing installation: transformers 5.0.0\n"}
+,{"stream_name":"stdout","time":235.082912489,"data":"    Uninstalling transformers-5.0.0:\n"}
+,{"stream_name":"stdout","time":235.284958768,"data":"    Uninstalling transformers-5.0.0:\n"}
+,{"stream_name":"stdout","time":237.606753204,"data":"      Successfully uninstalled transformers-5.0.0\n"}
+,{"stream_name":"stdout","time":237.80857624,"data":"      Successfully uninstalled transformers-5.0.0\n"}
+,{"stream_name":"stdout","time":243.681198567,"data":"  Attempting uninstall: torchvision\n"}
+,{"stream_name":"stdout","time":243.847850837,"data":"    Found existing installation: torchvision 0.25.0+cu128\n"}
+,{"stream_name":"stdout","time":243.859054631,"data":"    Uninstalling torchvision-0.25.0+cu128:\n"}
+,{"stream_name":"stdout","time":243.888127093,"data":"  Attempting uninstall: torchvision\n"}
+,{"stream_name":"stdout","time":243.888137923,"data":"    Found existing installation: torchvision 0.25.0+cu128\n"}
+,{"stream_name":"stdout","time":243.888149397,"data":"    Uninstalling torchvision-0.25.0+cu128:\n"}
+,{"stream_name":"stdout","time":244.206627202,"data":"      Successfully uninstalled torchvision-0.25.0+cu128\n"}
+,{"stream_name":"stdout","time":244.408861217,"data":"      Successfully uninstalled torchvision-0.25.0+cu128\n"}
+,{"stream_name":"stdout","time":244.712034925,"data":"  Attempting uninstall: torchaudio\n"}
+,{"stream_name":"stdout","time":244.868218487,"data":"    Found existing installation: torchaudio 2.10.0+cu128\n"}
+,{"stream_name":"stdout","time":244.874800234,"data":"    Uninstalling torchaudio-2.10.0+cu128:\n"}
+,{"stream_name":"stdout","time":244.914294356,"data":"  Attempting uninstall: torchaudio\n"}
+,{"stream_name":"stdout","time":244.914300588,"data":"    Found existing installation: torchaudio 2.10.0+cu128\n"}
+,{"stream_name":"stdout","time":244.91430256,"data":"    Uninstalling torchaudio-2.10.0+cu128:\n"}
+,{"stream_name":"stdout","time":245.028466917,"data":"      Successfully uninstalled torchaudio-2.10.0+cu128\n"}
+,{"stream_name":"stdout","time":245.230357774,"data":"      Successfully uninstalled torchaudio-2.10.0+cu128\n"}
+,{"stream_name":"stdout","time":246.313051253,"data":"  Attempting uninstall: datasets\n"}
+,{"stream_name":"stdout","time":246.357116766,"data":"    Found existing installation: datasets 4.8.3\n"}
+,{"stream_name":"stdout","time":246.367270902,"data":"    Uninstalling datasets-4.8.3:\n"}
+,{"stream_name":"stdout","time":246.515269998,"data":"  Attempting uninstall: datasets\n"}
+,{"stream_name":"stdout","time":246.515295246,"data":"    Found existing installation: datasets 4.8.3\n"}
+,{"stream_name":"stdout","time":246.515297469,"data":"    Uninstalling datasets-4.8.3:\n"}
+,{"stream_name":"stdout","time":246.534875309,"data":"      Successfully uninstalled datasets-4.8.3\n"}
+,{"stream_name":"stdout","time":246.736854757,"data":"      Successfully uninstalled datasets-4.8.3\n"}
+,{"stream_name":"stderr","time":262.341812068,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+,{"stream_name":"stderr","time":262.341843195,"data":"pyldavis 3.4.1 requires scikit-learn\u003e=1.0.0, which is not installed.\n"}
+,{"stream_name":"stderr","time":262.341845832,"data":"tpot 1.1.0 requires matplotlib\u003e=3.6.2, which is not installed.\n"}
+,{"stream_name":"stderr","time":262.341847648,"data":"tpot 1.1.0 requires scikit-learn\u003e=1.6, which is not installed.\n"}
+,{"stream_name":"stderr","time":262.341849352,"data":"ydata-profiling 4.18.1 requires matplotlib\u003c=3.10,\u003e=3.5, which is not installed.\n"}
+,{"stream_name":"stderr","time":262.341851345,"data":"librosa 0.11.0 requires scikit-learn\u003e=1.1.0, which is not installed.\n"}
+,{"stream_name":"stderr","time":262.341853068,"data":"cuml-cu12 26.2.0 requires scikit-learn\u003e=1.5, which is not installed.\n"}
+,{"stream_name":"stderr","time":262.341854975,"data":"shap 0.50.0 requires scikit-learn, which is not installed.\n"}
+,{"stream_name":"stderr","time":262.341856629,"data":"bigframes 2.35.0 requires google-cloud-bigquery-storage\u003c3.0.0,\u003e=2.30.0, which is not installed.\n"}
+,{"stream_name":"stderr","time":262.341858435,"data":"bigframes 2.35.0 requires matplotlib\u003e=3.7.1, which is not installed.\n"}
+,{"stream_name":"stderr","time":262.341860264,"data":"giddy 2.3.8 requires matplotlib, which is not installed.\n"}
+,{"stream_name":"stderr","time":262.341861844,"data":"sentence-transformers 5.2.3 requires scikit-learn, which is not installed.\n"}
+,{"stream_name":"stderr","time":262.341863645,"data":"pynndescent 0.6.0 requires scikit-learn\u003e=0.18, which is not installed.\n"}
+,{"stream_name":"stderr","time":262.341875148,"data":"umap-learn 0.5.11 requires scikit-learn\u003e=1.6, which is not installed.\n"}
+,{"stream_name":"stderr","time":262.34187658,"data":"fastai 2.8.7 requires matplotlib, which is not installed.\n"}
+,{"stream_name":"stderr","time":262.341878229,"data":"fastai 2.8.7 requires scikit-learn, which is not installed.\n"}
+,{"stream_name":"stderr","time":262.341879544,"data":"arviz 0.22.0 requires matplotlib\u003e=3.8, which is not installed.\n"}
+,{"stream_name":"stderr","time":262.341880942,"data":"segregation 2.5.3 requires matplotlib, which is not installed.\n"}
+,{"stream_name":"stderr","time":262.341882349,"data":"segregation 2.5.3 requires scikit-learn\u003e=0.21.3, which is not installed.\n"}
+,{"stream_name":"stderr","time":262.341883612,"data":"s3fs 2026.2.0 requires fsspec==2026.2.0, but you have fsspec 2025.9.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":262.341885232,"data":"gcsfs 2025.3.0 requires fsspec==2025.3.0, but you have fsspec 2025.9.0 which is incompatible.\n"}
+,{"stream_name":"stdout","time":262.341879698,"data":"Successfully installed anthropic-0.71.0 apache-tvm-ffi-0.1.7 astor-0.8.1 bitsandbytes-0.49.0 cbor2-5.7.1 compressed-tensors-0.12.2 cut_cross_entropy-25.1.1 datasets-4.3.0 depyf-0.20.0 dill-0.4.0 diskcache-5.6.3 fastapi-cli-0.0.20 fastapi-cloud-cli-0.8.0 fastar-0.8.0 flashinfer-python-0.5.2 fsspec-2025.9.0 gguf-0.17.1 hf_transfer-0.1.9 huggingface_hub-0.36.0 interegular-0.3.3 lark-1.2.2 llguidance-1.3.0 llvmlite-0.44.0 lm-format-enforcer-0.11.3 loguru-0.7.3 mistral_common-1.8.8 model-hosting-container-standards-0.1.12 msgspec-0.20.0 numba-0.61.2 nvidia-cudnn-frontend-1.17.0 nvidia-cutlass-dsl-4.3.4 nvidia-nvshmem-cu12-3.3.20 openai_harmony-0.0.8 outlines_core-0.2.11 partial-json-parser-0.2.1.1.post7 prometheus-fastapi-instrumentator-7.1.0 pybase64-1.4.3 pycountry-24.6.1 pydantic-extra-types-2.10.6 rich-toolkit-0.17.1 rignore-0.7.6 setproctitle-1.3.7 setuptools-80.9.0 supervisor-4.3.0 torch-2.9.0+cu128 torchao-0.15.0+cu128 torchaudio-2.9.0+cu128 torchvision-0.24.0+cu128 transformers-4.57.3 triton-3.5.0 trl-0.24.0 tyro-1.0.3 unsloth-2025.12.9 unsloth_zoo-2025.12.7 vllm-0.11.2 xformers-0.0.33.post1 xgrammar-0.1.25\n"}
+,{"stream_name":"stdout","time":262.465025602,"data":"Successfully installed anthropic-0.71.0 apache-tvm-ffi-0.1.7 astor-0.8.1 bitsandbytes-0.49.0 cbor2-5.7.1 compressed-tensors-0.12.2 cut_cross_entropy-25.1.1 datasets-4.3.0 depyf-0.20.0 dill-0.4.0 diskcache-5.6.3 fastapi-cli-0.0.20 fastapi-cloud-cli-0.8.0 fastar-0.8.0 flashinfer-python-0.5.2 fsspec-2025.9.0 gguf-0.17.1 hf_transfer-0.1.9 huggingface_hub-0.36.0 interegular-0.3.3 lark-1.2.2 llguidance-1.3.0 llvmlite-0.44.0 lm-format-enforcer-0.11.3 loguru-0.7.3 mistral_common-1.8.8 model-hosting-container-standards-0.1.12 msgspec-0.20.0 numba-0.61.2 nvidia-cudnn-frontend-1.17.0 nvidia-cutlass-dsl-4.3.4 nvidia-nvshmem-cu12-3.3.20 openai_harmony-0.0.8 outlines_core-0.2.11 partial-json-parser-0.2.1.1.post7 prometheus-fastapi-instrumentator-7.1.0 pybase64-1.4.3 pycountry-24.6.1 pydantic-extra-types-2.10.6 rich-toolkit-0.17.1 rignore-0.7.6 setproctitle-1.3.7 setuptools-80.9.0 supervisor-4.3.0 torch-2.9.0+cu128 torchao-0.15.0+cu128 torchaudio-2.9.0+cu128 torchvision-0.24.0+cu128 transformers-4.57.3 triton-3.5.0 trl-0.24.0 tyro-1.0.3 unsloth-2025.12.9 unsloth_zoo-2025.12.7 vllm-0.11.2 xformers-0.0.33.post1 xgrammar-0.1.25\n"}
+,{"stream_name":"stderr","time":262.465604467,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+,{"stream_name":"stderr","time":262.465619676,"data":"pyldavis 3.4.1 requires scikit-learn\u003e=1.0.0, which is not installed.\n"}
+,{"stream_name":"stderr","time":262.465621797,"data":"tpot 1.1.0 requires matplotlib\u003e=3.6.2, which is not installed.\n"}
+,{"stream_name":"stderr","time":262.465637652,"data":"tpot 1.1.0 requires scikit-learn\u003e=1.6, which is not installed.\n"}
+,{"stream_name":"stderr","time":262.465639075,"data":"ydata-profiling 4.18.1 requires matplotlib\u003c=3.10,\u003e=3.5, which is not installed.\n"}
+,{"stream_name":"stderr","time":262.465640514,"data":"librosa 0.11.0 requires scikit-learn\u003e=1.1.0, which is not installed.\n"}
+,{"stream_name":"stderr","time":262.465641884,"data":"cuml-cu12 26.2.0 requires scikit-learn\u003e=1.5, which is not installed.\n"}
+,{"stream_name":"stderr","time":262.465643181,"data":"shap 0.50.0 requires scikit-learn, which is not installed.\n"}
+,{"stream_name":"stderr","time":262.465644568,"data":"bigframes 2.35.0 requires google-cloud-bigquery-storage\u003c3.0.0,\u003e=2.30.0, which is not installed.\n"}
+,{"stream_name":"stderr","time":262.465645887,"data":"bigframes 2.35.0 requires matplotlib\u003e=3.7.1, which is not installed.\n"}
+,{"stream_name":"stderr","time":262.465647266,"data":"giddy 2.3.8 requires matplotlib, which is not installed.\n"}
+,{"stream_name":"stderr","time":262.465648502,"data":"sentence-transformers 5.2.3 requires scikit-learn, which is not installed.\n"}
+,{"stream_name":"stderr","time":262.465649961,"data":"pynndescent 0.6.0 requires scikit-learn\u003e=0.18, which is not installed.\n"}
+,{"stream_name":"stderr","time":262.465651718,"data":"umap-learn 0.5.11 requires scikit-learn\u003e=1.6, which is not installed.\n"}
+,{"stream_name":"stderr","time":262.465653763,"data":"fastai 2.8.7 requires matplotlib, which is not installed.\n"}
+,{"stream_name":"stderr","time":262.465655795,"data":"fastai 2.8.7 requires scikit-learn, which is not installed.\n"}
+,{"stream_name":"stderr","time":262.465657762,"data":"arviz 0.22.0 requires matplotlib\u003e=3.8, which is not installed.\n"}
+,{"stream_name":"stderr","time":262.465659828,"data":"segregation 2.5.3 requires matplotlib, which is not installed.\n"}
+,{"stream_name":"stderr","time":262.465661638,"data":"segregation 2.5.3 requires scikit-learn\u003e=0.21.3, which is not installed.\n"}
+,{"stream_name":"stderr","time":262.465663604,"data":"s3fs 2026.2.0 requires fsspec==2026.2.0, but you have fsspec 2025.9.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":262.465665722,"data":"gcsfs 2025.3.0 requires fsspec==2025.3.0, but you have fsspec 2025.9.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":262.465667866,"data":"\n"}
+,{"stream_name":"stderr","time":262.465669812,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+,{"stream_name":"stderr","time":262.46567238,"data":"pyldavis 3.4.1 requires scikit-learn\u003e=1.0.0, which is not installed.\n"}
+,{"stream_name":"stderr","time":262.465674556,"data":"tpot 1.1.0 requires matplotlib\u003e=3.6.2, which is not installed.\n"}
+,{"stream_name":"stderr","time":262.465677068,"data":"tpot 1.1.0 requires scikit-learn\u003e=1.6, which is not installed.\n"}
+,{"stream_name":"stderr","time":262.46567907,"data":"ydata-profiling 4.18.1 requires matplotlib\u003c=3.10,\u003e=3.5, which is not installed.\n"}
+,{"stream_name":"stderr","time":262.465681976,"data":"librosa 0.11.0 requires scikit-learn\u003e=1.1.0, which is not installed.\n"}
+,{"stream_name":"stderr","time":262.465684155,"data":"cuml-cu12 26.2.0 requires scikit-learn\u003e=1.5, which is not installed.\n"}
+,{"stream_name":"stderr","time":262.465685998,"data":"shap 0.50.0 requires scikit-learn, which is not installed.\n"}
+,{"stream_name":"stderr","time":262.4656873,"data":"bigframes 2.35.0 requires google-cloud-bigquery-storage\u003c3.0.0,\u003e=2.30.0, which is not installed.\n"}
+,{"stream_name":"stderr","time":262.465690728,"data":"bigframes 2.35.0 requires matplotlib\u003e=3.7.1, which is not installed.\n"}
+,{"stream_name":"stderr","time":262.46569198,"data":"giddy 2.3.8 requires matplotlib, which is not installed.\n"}
+,{"stream_name":"stderr","time":262.465693181,"data":"sentence-transformers 5.2.3 requires scikit-learn, which is not installed.\n"}
+,{"stream_name":"stderr","time":262.46569449,"data":"pynndescent 0.6.0 requires scikit-learn\u003e=0.18, which is not installed.\n"}
+,{"stream_name":"stderr","time":262.465695758,"data":"umap-learn 0.5.11 requires scikit-learn\u003e=1.6, which is not installed.\n"}
+,{"stream_name":"stderr","time":262.465697195,"data":"fastai 2.8.7 requires matplotlib, which is not installed.\n"}
+,{"stream_name":"stderr","time":262.465698432,"data":"fastai 2.8.7 requires scikit-learn, which is not installed.\n"}
+,{"stream_name":"stderr","time":262.465699648,"data":"arviz 0.22.0 requires matplotlib\u003e=3.8, which is not installed.\n"}
+,{"stream_name":"stderr","time":262.465700926,"data":"segregation 2.5.3 requires matplotlib, which is not installed.\n"}
+,{"stream_name":"stderr","time":262.465702168,"data":"segregation 2.5.3 requires scikit-learn\u003e=0.21.3, which is not installed.\n"}
+,{"stream_name":"stderr","time":262.465703402,"data":"s3fs 2026.2.0 requires fsspec==2026.2.0, but you have fsspec 2025.9.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":262.465704657,"data":"gcsfs 2025.3.0 requires fsspec==2025.3.0, but you have fsspec 2025.9.0 which is incompatible.\n"}
+,{"stream_name":"stdout","time":262.485321072,"data":"cl100k_base.tiktoken\n"}
+,{"stream_name":"stdout","time":262.485334715,"data":"o200k_base.tiktoken\n"}
+,{"stream_name":"stdout","time":262.486849203,"data":"cl100k_base.tiktoken\n"}
+,{"stream_name":"stdout","time":262.486866466,"data":"o200k_base.tiktoken\n"}
+,{"stream_name":"stdout","time":272.350281248,"data":"Loading model weights from /kaggle/input/gpt-oss-120b/transformers/default/1 into OS Page Cache...\n"}
+,{"stream_name":"stdout","time":365.800542413,"data":"Processed 26 files (65.28 GB) in 93.44 seconds.\n"}
+,{"stream_name":"stdout","time":365.800569818,"data":"\n"}
+,{"stream_name":"stdout","time":366.039892631,"data":"Waiting for vLLM server...\n"}
+,{"stream_name":"stdout","time":497.331406908,"data":"Server is ready (took 131.29 seconds).\n"}
+,{"stream_name":"stdout","time":497.331438564,"data":"\n"}
+,{"stream_name":"stdout","time":497.331441987,"data":"Initializing 16 persistent Jupyter kernels...\n"}
+,{"stream_name":"stdout","time":499.956451538,"data":"Kernels initialized in 2.83 seconds.\n"}
+,{"stream_name":"stdout","time":499.956485368,"data":"\n"}
+,{"stream_name":"stdout","time":514.549449428,"data":"\n"}
+,{"stream_name":"stdout","time":514.549483282,"data":"Problem: A tournament is held with $2^{20}$ runners each of which has a different running speed. The competition consists of $20$ rounds. The winner of each race in the $i^{\\text{th}}$ round receives $2^{20-i}$ points and the loser gets no points. Let $N$ denote the number of possible orderings of the competitors at the end of the tournament. Let $k$ be the largest positive integer such that $10^k$ divides $N$. What is the remainder when $k$ is divided by $10^{5}$?\n"}
+,{"stream_name":"stdout","time":514.549488315,"data":"\n"}
+,{"stream_name":"stdout","time":514.549490164,"data":"Budget: 900.00 seconds | Deadline: 1774947127.64\n"}
+,{"stream_name":"stdout","time":514.549491846,"data":"\n"}
+,{"stream_name":"stdout","time":1117.7396953,"data":"\n"}
+,{"stream_name":"stdout","time":1117.739741631,"data":"Final Answer: 62097\n"}
+,{"stream_name":"stdout","time":1117.739752818,"data":"\n"}
+,{"stream_name":"stdout","time":1117.760328154,"data":"\n"}
+,{"stream_name":"stdout","time":1117.760352728,"data":"========================================\n"}
+,{"stream_name":"stdout","time":1117.760354815,"data":"📊 ОЦЕНКА РЕЗУЛЬТАТОВ ЛОКАЛЬНОГО ПРОГОНА\n"}
+,{"stream_name":"stdout","time":1117.760357401,"data":"========================================\n"}
+,{"stream_name":"stdout","time":1118.056817828,"data":"\n"}
+,{"stream_name":"stdout","time":1118.056837977,"data":"✅ Решено правильно: 0 из 1 (0.0%)\n"}
+,{"stream_name":"stdout","time":1118.056840647,"data":"\n"}
+,{"stream_name":"stdout","time":1118.056842074,"data":"❌ Ошибки модели:\n"}
+,{"stream_name":"stderr","time":1119.355326334,"data":"[ColabKernelApp] ERROR | Event loop stopped before Future completed.\n"}
+,{"stream_name":"stderr","time":1119.355349796,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":1119.355352195,"data":"  File \"/usr/local/lib/python3.12/dist-packages/jupyter_client/manager.py\", line 82, in wrapper\n"}
+,{"stream_name":"stderr","time":1119.355354394,"data":"    out = await method(self, *args, **kwargs)\n"}
+,{"stream_name":"stderr","time":1119.355355886,"data":"          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":1119.355357298,"data":"  File \"/usr/local/lib/python3.12/dist-packages/jupyter_client/manager.py\", line 498, in _async_shutdown_kernel\n"}
+,{"stream_name":"stderr","time":1119.35535874,"data":"    await ensure_async(self._kill_kernel())\n"}
+,{"stream_name":"stderr","time":1119.355359933,"data":"                       ^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":1119.355361167,"data":"  File \"/usr/local/lib/python3.12/dist-packages/jupyter_client/utils.py\", line 30, in wrapped\n"}
+,{"stream_name":"stderr","time":1119.355362711,"data":"    raise e\n"}
+,{"stream_name":"stderr","time":1119.355363951,"data":"  File \"/usr/local/lib/python3.12/dist-packages/jupyter_client/utils.py\", line 27, in wrapped\n"}
+,{"stream_name":"stderr","time":1119.355365263,"data":"    return loop.run_until_complete(future)\n"}
+,{"stream_name":"stderr","time":1119.355366477,"data":"           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":1119.355367858,"data":"  File \"/usr/local/lib/python3.12/dist-packages/nest_asyncio.py\", line 96, in run_until_complete\n"}
+,{"stream_name":"stderr","time":1119.355369258,"data":"    raise RuntimeError(\n"}
+,{"stream_name":"stderr","time":1119.35537049,"data":"RuntimeError: Event loop stopped before Future completed.\n"}
+,{"stream_name":"stderr","time":1119.357014471,"data":"[ColabKernelApp] ERROR | Event loop stopped before Future completed.\n"}
+,{"stream_name":"stderr","time":1119.357035123,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":1119.357037447,"data":"  File \"/usr/local/lib/python3.12/dist-packages/jupyter_client/manager.py\", line 82, in wrapper\n"}
+,{"stream_name":"stderr","time":1119.357039215,"data":"    out = await method(self, *args, **kwargs)\n"}
+,{"stream_name":"stderr","time":1119.357040445,"data":"          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":1119.357041691,"data":"  File \"/usr/local/lib/python3.12/dist-packages/jupyter_client/manager.py\", line 498, in _async_shutdown_kernel\n"}
+,{"stream_name":"stderr","time":1119.357043194,"data":"    await ensure_async(self._kill_kernel())\n"}
+,{"stream_name":"stderr","time":1119.357044336,"data":"                       ^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":1119.357045527,"data":"  File \"/usr/local/lib/python3.12/dist-packages/jupyter_client/utils.py\", line 30, in wrapped\n"}
+,{"stream_name":"stderr","time":1119.357056204,"data":"    raise e\n"}
+,{"stream_name":"stderr","time":1119.357057857,"data":"  File \"/usr/local/lib/python3.12/dist-packages/jupyter_client/utils.py\", line 27, in wrapped\n"}
+,{"stream_name":"stderr","time":1119.357059228,"data":"    return loop.run_until_complete(future)\n"}
+,{"stream_name":"stderr","time":1119.357060363,"data":"           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":1119.357061539,"data":"  File \"/usr/local/lib/python3.12/dist-packages/nest_asyncio.py\", line 96, in run_until_complete\n"}
+,{"stream_name":"stderr","time":1119.357063013,"data":"    raise RuntimeError(\n"}
+,{"stream_name":"stderr","time":1119.357064163,"data":"RuntimeError: Event loop stopped before Future completed.\n"}
+,{"stream_name":"stderr","time":1119.358453529,"data":"[ColabKernelApp] ERROR | Event loop stopped before Future completed.\n"}
+,{"stream_name":"stderr","time":1119.358473938,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":1119.358476005,"data":"  File \"/usr/local/lib/python3.12/dist-packages/jupyter_client/manager.py\", line 82, in wrapper\n"}
+,{"stream_name":"stderr","time":1119.358477593,"data":"    out = await method(self, *args, **kwargs)\n"}
+,{"stream_name":"stderr","time":1119.358478877,"data":"          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":1119.358480099,"data":"  File \"/usr/local/lib/python3.12/dist-packages/jupyter_client/manager.py\", line 498, in _async_shutdown_kernel\n"}
+,{"stream_name":"stderr","time":1119.358481527,"data":"    await ensure_async(self._kill_kernel())\n"}
+,{"stream_name":"stderr","time":1119.358482672,"data":"                       ^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":1119.358483943,"data":"  File \"/usr/local/lib/python3.12/dist-packages/jupyter_client/utils.py\", line 30, in wrapped\n"}
+,{"stream_name":"stderr","time":1119.358485341,"data":"    raise e\n"}
+,{"stream_name":"stderr","time":1119.358486677,"data":"  File \"/usr/local/lib/python3.12/dist-packages/jupyter_client/utils.py\", line 27, in wrapped\n"}
+,{"stream_name":"stderr","time":1119.358488015,"data":"    return loop.run_until_complete(future)\n"}
+,{"stream_name":"stderr","time":1119.358489205,"data":"           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":1119.358490403,"data":"  File \"/usr/local/lib/python3.12/dist-packages/nest_asyncio.py\", line 96, in run_until_complete\n"}
+,{"stream_name":"stderr","time":1119.358491856,"data":"    raise RuntimeError(\n"}
+,{"stream_name":"stderr","time":1119.358493087,"data":"RuntimeError: Event loop stopped before Future completed.\n"}
+,{"stream_name":"stderr","time":1119.359970479,"data":"[ColabKernelApp] ERROR | Event loop stopped before Future completed.\n"}
+,{"stream_name":"stderr","time":1119.359982715,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":1119.359984675,"data":"  File \"/usr/local/lib/python3.12/dist-packages/jupyter_client/manager.py\", line 82, in wrapper\n"}
+,{"stream_name":"stderr","time":1119.359986472,"data":"    out = await method(self, *args, **kwargs)\n"}
+,{"stream_name":"stderr","time":1119.359987679,"data":"          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":1119.359988858,"data":"  File \"/usr/local/lib/python3.12/dist-packages/jupyter_client/manager.py\", line 498, in _async_shutdown_kernel\n"}
+,{"stream_name":"stderr","time":1119.359990213,"data":"    await ensure_async(self._kill_kernel())\n"}
+,{"stream_name":"stderr","time":1119.359991449,"data":"                       ^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":1119.360007826,"data":"  File \"/usr/local/lib/python3.12/dist-packages/jupyter_client/utils.py\", line 30, in wrapped\n"}
+,{"stream_name":"stderr","time":1119.360009412,"data":"    raise e\n"}
+,{"stream_name":"stderr","time":1119.360010642,"data":"  File \"/usr/local/lib/python3.12/dist-packages/jupyter_client/utils.py\", line 27, in wrapped\n"}
+,{"stream_name":"stderr","time":1119.360012002,"data":"    return loop.run_until_complete(future)\n"}
+,{"stream_name":"stderr","time":1119.360013153,"data":"           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":1119.360014332,"data":"  File \"/usr/local/lib/python3.12/dist-packages/nest_asyncio.py\", line 96, in run_until_complete\n"}
+,{"stream_name":"stderr","time":1119.360015675,"data":"    raise RuntimeError(\n"}
+,{"stream_name":"stderr","time":1119.360016939,"data":"RuntimeError: Event loop stopped before Future completed.\n"}
+,{"stream_name":"stderr","time":1119.361498742,"data":"[ColabKernelApp] ERROR | Event loop stopped before Future completed.\n"}
+,{"stream_name":"stderr","time":1119.361518266,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":1119.361520392,"data":"  File \"/usr/local/lib/python3.12/dist-packages/jupyter_client/manager.py\", line 82, in wrapper\n"}
+,{"stream_name":"stderr","time":1119.361522029,"data":"    out = await method(self, *args, **kwargs)\n"}
+,{"stream_name":"stderr","time":1119.361523468,"data":"          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":1119.361524814,"data":"  File \"/usr/local/lib/python3.12/dist-packages/jupyter_client/manager.py\", line 498, in _async_shutdown_kernel\n"}
+,{"stream_name":"stderr","time":1119.361526242,"data":"    await ensure_async(self._kill_kernel())\n"}
+,{"stream_name":"stderr","time":1119.361527575,"data":"                       ^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":1119.361528854,"data":"  File \"/usr/local/lib/python3.12/dist-packages/jupyter_client/utils.py\", line 30, in wrapped\n"}
+,{"stream_name":"stderr","time":1119.361530386,"data":"    raise e\n"}
+,{"stream_name":"stderr","time":1119.361531579,"data":"  File \"/usr/local/lib/python3.12/dist-packages/jupyter_client/utils.py\", line 27, in wrapped\n"}
+,{"stream_name":"stderr","time":1119.361532989,"data":"    return loop.run_until_complete(future)\n"}
+,{"stream_name":"stderr","time":1119.361534439,"data":"           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":1119.361535705,"data":"  File \"/usr/local/lib/python3.12/dist-packages/nest_asyncio.py\", line 96, in run_until_complete\n"}
+,{"stream_name":"stderr","time":1119.361537064,"data":"    raise RuntimeError(\n"}
+,{"stream_name":"stderr","time":1119.361538438,"data":"RuntimeError: Event loop stopped before Future completed.\n"}
+,{"stream_name":"stderr","time":1119.362935761,"data":"[ColabKernelApp] ERROR | Event loop stopped before Future completed.\n"}
+,{"stream_name":"stderr","time":1119.362952143,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":1119.362954155,"data":"  File \"/usr/local/lib/python3.12/dist-packages/jupyter_client/manager.py\", line 82, in wrapper\n"}
+,{"stream_name":"stderr","time":1119.362955746,"data":"    out = await method(self, *args, **kwargs)\n"}
+,{"stream_name":"stderr","time":1119.362957144,"data":"          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":1119.362958445,"data":"  File \"/usr/local/lib/python3.12/dist-packages/jupyter_client/manager.py\", line 498, in _async_shutdown_kernel\n"}
+,{"stream_name":"stderr","time":1119.362960135,"data":"    await ensure_async(self._kill_kernel())\n"}
+,{"stream_name":"stderr","time":1119.362961386,"data":"                       ^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":1119.362971553,"data":"  File \"/usr/local/lib/python3.12/dist-packages/jupyter_client/utils.py\", line 30, in wrapped\n"}
+,{"stream_name":"stderr","time":1119.362973872,"data":"    raise e\n"}
+,{"stream_name":"stderr","time":1119.362975315,"data":"  File \"/usr/local/lib/python3.12/dist-packages/jupyter_client/utils.py\", line 27, in wrapped\n"}
+,{"stream_name":"stderr","time":1119.362976691,"data":"    return loop.run_until_complete(future)\n"}
+,{"stream_name":"stderr","time":1119.362978026,"data":"           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":1119.362979288,"data":"  File \"/usr/local/lib/python3.12/dist-packages/nest_asyncio.py\", line 96, in run_until_complete\n"}
+,{"stream_name":"stderr","time":1119.362981044,"data":"    raise RuntimeError(\n"}
+,{"stream_name":"stderr","time":1119.36298248,"data":"RuntimeError: Event loop stopped before Future completed.\n"}
+,{"stream_name":"stderr","time":1119.364279672,"data":"[ColabKernelApp] ERROR | Event loop stopped before Future completed.\n"}
+,{"stream_name":"stderr","time":1119.364287451,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":1119.364288876,"data":"  File \"/usr/local/lib/python3.12/dist-packages/jupyter_client/manager.py\", line 82, in wrapper\n"}
+,{"stream_name":"stderr","time":1119.364290566,"data":"    out = await method(self, *args, **kwargs)\n"}
+,{"stream_name":"stderr","time":1119.364292006,"data":"          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":1119.364293412,"data":"  File \"/usr/local/lib/python3.12/dist-packages/jupyter_client/manager.py\", line 498, in _async_shutdown_kernel\n"}
+,{"stream_name":"stderr","time":1119.364294781,"data":"    await ensure_async(self._kill_kernel())\n"}
+,{"stream_name":"stderr","time":1119.364296068,"data":"                       ^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":1119.364297273,"data":"  File \"/usr/local/lib/python3.12/dist-packages/jupyter_client/utils.py\", line 30, in wrapped\n"}
+,{"stream_name":"stderr","time":1119.364298702,"data":"    raise e\n"}
+,{"stream_name":"stderr","time":1119.364299944,"data":"  File \"/usr/local/lib/python3.12/dist-packages/jupyter_client/utils.py\", line 27, in wrapped\n"}
+,{"stream_name":"stderr","time":1119.364301339,"data":"    return loop.run_until_complete(future)\n"}
+,{"stream_name":"stderr","time":1119.364302544,"data":"           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":1119.364304617,"data":"  File \"/usr/local/lib/python3.12/dist-packages/nest_asyncio.py\", line 96, in run_until_complete\n"}
+,{"stream_name":"stderr","time":1119.364306503,"data":"    raise RuntimeError(\n"}
+,{"stream_name":"stderr","time":1119.364308079,"data":"RuntimeError: Event loop stopped before Future completed.\n"}
+,{"stream_name":"stderr","time":1119.365644775,"data":"[ColabKernelApp] ERROR | Event loop stopped before Future completed.\n"}
+,{"stream_name":"stderr","time":1119.36565212,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":1119.365653655,"data":"  File \"/usr/local/lib/python3.12/dist-packages/jupyter_client/manager.py\", line 82, in wrapper\n"}
+,{"stream_name":"stderr","time":1119.36565533,"data":"    out = await method(self, *args, **kwargs)\n"}
+,{"stream_name":"stderr","time":1119.365656687,"data":"          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":1119.365657964,"data":"  File \"/usr/local/lib/python3.12/dist-packages/jupyter_client/manager.py\", line 498, in _async_shutdown_kernel\n"}
+,{"stream_name":"stderr","time":1119.365659376,"data":"    await ensure_async(self._kill_kernel())\n"}
+,{"stream_name":"stderr","time":1119.365665269,"data":"                       ^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":1119.365666571,"data":"  File \"/usr/local/lib/python3.12/dist-packages/jupyter_client/utils.py\", line 30, in wrapped\n"}
+,{"stream_name":"stderr","time":1119.365667934,"data":"    raise e\n"}
+,{"stream_name":"stderr","time":1119.365669119,"data":"  File \"/usr/local/lib/python3.12/dist-packages/jupyter_client/utils.py\", line 27, in wrapped\n"}
+,{"stream_name":"stderr","time":1119.365670577,"data":"    return loop.run_until_complete(future)\n"}
+,{"stream_name":"stderr","time":1119.365671795,"data":"           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":1119.365673062,"data":"  File \"/usr/local/lib/python3.12/dist-packages/nest_asyncio.py\", line 96, in run_until_complete\n"}
+,{"stream_name":"stderr","time":1119.365674489,"data":"    raise RuntimeError(\n"}
+,{"stream_name":"stderr","time":1119.365675802,"data":"RuntimeError: Event loop stopped before Future completed.\n"}
+,{"stream_name":"stderr","time":1119.367396013,"data":"[ColabKernelApp] ERROR | Event loop stopped before Future completed.\n"}
+,{"stream_name":"stderr","time":1119.367402283,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":1119.3674039,"data":"  File \"/usr/local/lib/python3.12/dist-packages/jupyter_client/manager.py\", line 82, in wrapper\n"}
+,{"stream_name":"stderr","time":1119.367405454,"data":"    out = await method(self, *args, **kwargs)\n"}
+,{"stream_name":"stderr","time":1119.367406719,"data":"          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":1119.3674079,"data":"  File \"/usr/local/lib/python3.12/dist-packages/jupyter_client/manager.py\", line 498, in _async_shutdown_kernel\n"}
+,{"stream_name":"stderr","time":1119.367409429,"data":"    await ensure_async(self._kill_kernel())\n"}
+,{"stream_name":"stderr","time":1119.367410731,"data":"                       ^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":1119.367411935,"data":"  File \"/usr/local/lib/python3.12/dist-packages/jupyter_client/utils.py\", line 30, in wrapped\n"}
+,{"stream_name":"stderr","time":1119.3674134,"data":"    raise e\n"}
+,{"stream_name":"stderr","time":1119.367414648,"data":"  File \"/usr/local/lib/python3.12/dist-packages/jupyter_client/utils.py\", line 27, in wrapped\n"}
+,{"stream_name":"stderr","time":1119.367416162,"data":"    return loop.run_until_complete(future)\n"}
+,{"stream_name":"stderr","time":1119.367417351,"data":"           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":1119.367418495,"data":"  File \"/usr/local/lib/python3.12/dist-packages/nest_asyncio.py\", line 96, in run_until_complete\n"}
+,{"stream_name":"stderr","time":1119.36741998,"data":"    raise RuntimeError(\n"}
+,{"stream_name":"stderr","time":1119.367421172,"data":"RuntimeError: Event loop stopped before Future completed.\n"}
+,{"stream_name":"stderr","time":1119.368765525,"data":"[ColabKernelApp] ERROR | Event loop stopped before Future completed.\n"}
+,{"stream_name":"stderr","time":1119.368785973,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":1119.368788545,"data":"  File \"/usr/local/lib/python3.12/dist-packages/jupyter_client/manager.py\", line 82, in wrapper\n"}
+,{"stream_name":"stderr","time":1119.368790361,"data":"    out = await method(self, *args, **kwargs)\n"}
+,{"stream_name":"stderr","time":1119.368791856,"data":"          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":1119.36879331,"data":"  File \"/usr/local/lib/python3.12/dist-packages/jupyter_client/manager.py\", line 498, in _async_shutdown_kernel\n"}
+,{"stream_name":"stderr","time":1119.368794793,"data":"    await ensure_async(self._kill_kernel())\n"}
+,{"stream_name":"stderr","time":1119.368803707,"data":"                       ^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":1119.368805475,"data":"  File \"/usr/local/lib/python3.12/dist-packages/jupyter_client/utils.py\", line 30, in wrapped\n"}
+,{"stream_name":"stderr","time":1119.368807138,"data":"    raise e\n"}
+,{"stream_name":"stderr","time":1119.368808519,"data":"  File \"/usr/local/lib/python3.12/dist-packages/jupyter_client/utils.py\", line 27, in wrapped\n"}
+,{"stream_name":"stderr","time":1119.36880984,"data":"    return loop.run_until_complete(future)\n"}
+,{"stream_name":"stderr","time":1119.368811088,"data":"           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":1119.368812805,"data":"  File \"/usr/local/lib/python3.12/dist-packages/nest_asyncio.py\", line 96, in run_until_complete\n"}
+,{"stream_name":"stderr","time":1119.368814302,"data":"    raise RuntimeError(\n"}
+,{"stream_name":"stderr","time":1119.368815838,"data":"RuntimeError: Event loop stopped before Future completed.\n"}
+,{"stream_name":"stderr","time":1119.370180275,"data":"[ColabKernelApp] ERROR | Event loop stopped before Future completed.\n"}
+,{"stream_name":"stderr","time":1119.370197287,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":1119.370199127,"data":"  File \"/usr/local/lib/python3.12/dist-packages/jupyter_client/manager.py\", line 82, in wrapper\n"}
+,{"stream_name":"stderr","time":1119.370200833,"data":"    out = await method(self, *args, **kwargs)\n"}
+,{"stream_name":"stderr","time":1119.370201981,"data":"          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":1119.370203243,"data":"  File \"/usr/local/lib/python3.12/dist-packages/jupyter_client/manager.py\", line 498, in _async_shutdown_kernel\n"}
+,{"stream_name":"stderr","time":1119.37020462,"data":"    await ensure_async(self._kill_kernel())\n"}
+,{"stream_name":"stderr","time":1119.370205819,"data":"                       ^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":1119.370206995,"data":"  File \"/usr/local/lib/python3.12/dist-packages/jupyter_client/utils.py\", line 30, in wrapped\n"}
+,{"stream_name":"stderr","time":1119.370208361,"data":"    raise e\n"}
+,{"stream_name":"stderr","time":1119.370209721,"data":"  File \"/usr/local/lib/python3.12/dist-packages/jupyter_client/utils.py\", line 27, in wrapped\n"}
+,{"stream_name":"stderr","time":1119.370211283,"data":"    return loop.run_until_complete(future)\n"}
+,{"stream_name":"stderr","time":1119.370212472,"data":"           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":1119.37021363,"data":"  File \"/usr/local/lib/python3.12/dist-packages/nest_asyncio.py\", line 96, in run_until_complete\n"}
+,{"stream_name":"stderr","time":1119.370214981,"data":"    raise RuntimeError(\n"}
+,{"stream_name":"stderr","time":1119.370216218,"data":"RuntimeError: Event loop stopped before Future completed.\n"}
+,{"stream_name":"stderr","time":1119.371928005,"data":"[ColabKernelApp] ERROR | Event loop stopped before Future completed.\n"}
+,{"stream_name":"stderr","time":1119.371945872,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":1119.371948399,"data":"  File \"/usr/local/lib/python3.12/dist-packages/jupyter_client/manager.py\", line 82, in wrapper\n"}
+,{"stream_name":"stderr","time":1119.371950589,"data":"    out = await method(self, *args, **kwargs)\n"}
+,{"stream_name":"stderr","time":1119.371952509,"data":"          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":1119.371954242,"data":"  File \"/usr/local/lib/python3.12/dist-packages/jupyter_client/manager.py\", line 498, in _async_shutdown_kernel\n"}
+,{"stream_name":"stderr","time":1119.371964873,"data":"    await ensure_async(self._kill_kernel())\n"}
+,{"stream_name":"stderr","time":1119.37196696,"data":"                       ^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":1119.371969103,"data":"  File \"/usr/local/lib/python3.12/dist-packages/jupyter_client/utils.py\", line 30, in wrapped\n"}
+,{"stream_name":"stderr","time":1119.371971643,"data":"    raise e\n"}
+,{"stream_name":"stderr","time":1119.371973757,"data":"  File \"/usr/local/lib/python3.12/dist-packages/jupyter_client/utils.py\", line 27, in wrapped\n"}
+,{"stream_name":"stderr","time":1119.371976115,"data":"    return loop.run_until_complete(future)\n"}
+,{"stream_name":"stderr","time":1119.371978097,"data":"           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":1119.371980058,"data":"  File \"/usr/local/lib/python3.12/dist-packages/nest_asyncio.py\", line 96, in run_until_complete\n"}
+,{"stream_name":"stderr","time":1119.37198554,"data":"    raise RuntimeError(\n"}
+,{"stream_name":"stderr","time":1119.37198754,"data":"RuntimeError: Event loop stopped before Future completed.\n"}
+,{"stream_name":"stderr","time":1119.37335093,"data":"[ColabKernelApp] ERROR | Event loop stopped before Future completed.\n"}
+,{"stream_name":"stderr","time":1119.373373007,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":1119.373375202,"data":"  File \"/usr/local/lib/python3.12/dist-packages/jupyter_client/manager.py\", line 82, in wrapper\n"}
+,{"stream_name":"stderr","time":1119.373376827,"data":"    out = await method(self, *args, **kwargs)\n"}
+,{"stream_name":"stderr","time":1119.37337809,"data":"          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":1119.373379357,"data":"  File \"/usr/local/lib/python3.12/dist-packages/jupyter_client/manager.py\", line 498, in _async_shutdown_kernel\n"}
+,{"stream_name":"stderr","time":1119.373380899,"data":"    await ensure_async(self._kill_kernel())\n"}
+,{"stream_name":"stderr","time":1119.37338231,"data":"                       ^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":1119.373383678,"data":"  File \"/usr/local/lib/python3.12/dist-packages/jupyter_client/utils.py\", line 30, in wrapped\n"}
+,{"stream_name":"stderr","time":1119.373385147,"data":"    raise e\n"}
+,{"stream_name":"stderr","time":1119.373386477,"data":"  File \"/usr/local/lib/python3.12/dist-packages/jupyter_client/utils.py\", line 27, in wrapped\n"}
+,{"stream_name":"stderr","time":1119.373387811,"data":"    return loop.run_until_complete(future)\n"}
+,{"stream_name":"stderr","time":1119.373389061,"data":"           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":1119.373390318,"data":"  File \"/usr/local/lib/python3.12/dist-packages/nest_asyncio.py\", line 96, in run_until_complete\n"}
+,{"stream_name":"stderr","time":1119.37339203,"data":"    raise RuntimeError(\n"}
+,{"stream_name":"stderr","time":1119.373393592,"data":"RuntimeError: Event loop stopped before Future completed.\n"}
+,{"stream_name":"stderr","time":1119.374624616,"data":"[ColabKernelApp] ERROR | Event loop stopped before Future completed.\n"}
+,{"stream_name":"stderr","time":1119.374640942,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":1119.374643225,"data":"  File \"/usr/local/lib/python3.12/dist-packages/jupyter_client/manager.py\", line 82, in wrapper\n"}
+,{"stream_name":"stderr","time":1119.374644807,"data":"    out = await method(self, *args, **kwargs)\n"}
+,{"stream_name":"stderr","time":1119.37464601,"data":"          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":1119.374647259,"data":"  File \"/usr/local/lib/python3.12/dist-packages/jupyter_client/manager.py\", line 498, in _async_shutdown_kernel\n"}
+,{"stream_name":"stderr","time":1119.374657882,"data":"    await ensure_async(self._kill_kernel())\n"}
+,{"stream_name":"stderr","time":1119.374659372,"data":"                       ^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":1119.374660591,"data":"  File \"/usr/local/lib/python3.12/dist-packages/jupyter_client/utils.py\", line 30, in wrapped\n"}
+,{"stream_name":"stderr","time":1119.37466231,"data":"    raise e\n"}
+,{"stream_name":"stderr","time":1119.374663691,"data":"  File \"/usr/local/lib/python3.12/dist-packages/jupyter_client/utils.py\", line 27, in wrapped\n"}
+,{"stream_name":"stderr","time":1119.374665094,"data":"    return loop.run_until_complete(future)\n"}
+,{"stream_name":"stderr","time":1119.374669246,"data":"           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":1119.374670573,"data":"  File \"/usr/local/lib/python3.12/dist-packages/nest_asyncio.py\", line 96, in run_until_complete\n"}
+,{"stream_name":"stderr","time":1119.374672315,"data":"    raise RuntimeError(\n"}
+,{"stream_name":"stderr","time":1119.37467377,"data":"RuntimeError: Event loop stopped before Future completed.\n"}
+,{"stream_name":"stderr","time":1122.00992386,"data":"/usr/local/lib/python3.12/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":1122.009946707,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":1122.144688681,"data":"/usr/local/lib/python3.12/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":1122.144727029,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":1122.775689132,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":1123.00999489,"data":"[NbConvertApp] Writing 165262 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":1124.916597346,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":1125.650486321,"data":"[NbConvertApp] Writing 536935 bytes to __results__.html\n"}
 ]
