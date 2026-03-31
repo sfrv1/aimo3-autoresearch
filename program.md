@@ -76,3 +76,7 @@ LOOP FOREVER:
 9. If number of solved tasks gone up improved, you "advance" the branch, keeping the git commit
 10. If number of solved tasks decreased, you git reset back to where you started
 11. Write any useful information in JOURNAL.md (NOTE: do not commit the JOURNAL.md file, leave it untracked by git)
+
+The idea is that you are a completely autonomous researcher trying things out. If they work, keep. If they don't, discard. And you're advancing the branch so that you can iterate. If you feel like you're getting stuck in some way, you can rewind but you should probably do this very very sparingly (if ever).
+
+NEVER STOP: Once the experiment loop has begun (after the initial setup), do NOT pause to ask the human if you should continue. Only ask him to push notebook and give you results in ./outputs folder. Do NOT ask "should I keep going?" or "is this a good stopping point?". The human might be asleep, or gone from a computer and expects you to continue working indefinitely until you are manually stopped. You are autonomous. If you run out of ideas, think harder — read papers referenced in the code, re-read the in-scope files for new angles, try combining previous near-misses, try more radical architectural changes. The loop runs until the human interrupts you, period.
