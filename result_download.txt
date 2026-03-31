@@ -1,0 +1,2 @@
+kaggle kernels push
+kaggle kernels output vsafronov/aimo-3-autoresearch -p ./outputs

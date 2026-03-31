@@ -1,0 +1,20 @@
+{
+  "id": "vsafronov/aimo-3-autoresearch",
+  "title": "aimo-3-autoresearch",
+  "code_file": "aimo-3-autoresearch.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": false,
+  "model_sources": ["danielhanchen/gpt-oss-120b/Transformers/default/1"],
+    "dataset_sources": [
+        "vsafronov/aimo-unsolved"
+    ],
+    "kernel_sources": [
+        "andreasbis/aimo-3-utils"
+    ],
+    "competition_sources": [
+        "ai-mathematical-olympiad-progress-prize-3"
+    ]
+}

@@ -1,0 +1,76 @@
+[{"stream_name":"stderr","time":5.886302591,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":5.886383835,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":5.886392688,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":5.886396657,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":6.451857263,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":6.451887031,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":6.451893442,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":6.45189662,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":8.757891539,"data":"Found existing installation: keras 3.10.0\r\n"}
+,{"stream_name":"stdout","time":8.859031882,"data":"Uninstalling keras-3.10.0:\r\n"}
+,{"stream_name":"stdout","time":9.314621908,"data":"  Successfully uninstalled keras-3.10.0\r\n"}
+,{"stream_name":"stdout","time":9.517264028,"data":"Found existing installation: matplotlib 3.10.0\r\n"}
+,{"stream_name":"stdout","time":9.517292072,"data":"Uninstalling matplotlib-3.10.0:\r\n"}
+,{"stream_name":"stdout","time":21.096659923,"data":"  Successfully uninstalled matplotlib-3.10.0\r\n"}
+,{"stream_name":"stdout","time":21.703684946,"data":"Found existing installation: scikit-learn 1.6.1\r\n"}
+,{"stream_name":"stdout","time":21.754586129,"data":"Uninstalling scikit-learn-1.6.1:\r\n"}
+,{"stream_name":"stdout","time":22.564666493,"data":"  Successfully uninstalled scikit-learn-1.6.1\r\n"}
+,{"stream_name":"stdout","time":22.868778646,"data":"Found existing installation: tensorflow 2.19.0\r\n"}
+,{"stream_name":"stdout","time":23.576487891,"data":"Uninstalling tensorflow-2.19.0:\r\n"}
+,{"stream_name":"stdout","time":41.092692347,"data":"  Successfully uninstalled tensorflow-2.19.0\r\n"}
+,{"stream_name":"stdout","time":41.992368357,"data":"Note: you may need to restart the kernel to use updated packages.\n"}
+,{"stream_name":"stderr","time":42.063548532,"data":"tar (child): /kaggle/input/notebooks/andreasbis/aimo-3-utils/wheels.tar.gz: Cannot open: No such file or directory\n"}
+,{"stream_name":"stderr","time":42.06357703,"data":"tar (child): Error is not recoverable: exiting now\n"}
+,{"stream_name":"stderr","time":42.0635833,"data":"tar: Child returned status 2\n"}
+,{"stream_name":"stderr","time":42.06358894,"data":"tar: Error is not recoverable: exiting now\n"}
+,{"stream_name":"stderr","time":42.072084988,"data":"tar (child): /kaggle/input/notebooks/andreasbis/aimo-3-utils/wheels.tar.gz: Cannot open: No such file or directory\n"}
+,{"stream_name":"stderr","time":42.072109836,"data":"tar (child): Error is not recoverable: exiting now\n"}
+,{"stream_name":"stderr","time":42.072115874,"data":"tar: Child returned status 2\n"}
+,{"stream_name":"stderr","time":42.07212146,"data":"tar: Error is not recoverable: exiting now\n"}
+,{"stream_name":"stderr","time":42.072128603,"data":"\n"}
+,{"stream_name":"stderr","time":42.072132519,"data":"tar (child): /kaggle/input/notebooks/andreasbis/aimo-3-utils/wheels.tar.gz: Cannot open: No such file or directory\n"}
+,{"stream_name":"stderr","time":42.072135891,"data":"tar (child): Error is not recoverable: exiting now\n"}
+,{"stream_name":"stderr","time":42.072140376,"data":"tar: Child returned status 2\n"}
+,{"stream_name":"stderr","time":42.072158987,"data":"tar: Error is not recoverable: exiting now\n"}
+,{"stream_name":"stderr","time":42.407182682,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":42.407209633,"data":"  File \"\u003cstring\u003e\", line 1, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":42.407215748,"data":"  File \"/usr/local/lib/python3.12/dist-packages/papermill/execute.py\", line 131, in execute_notebook\n"}
+,{"stream_name":"stderr","time":42.407242326,"data":"    raise_for_execution_errors(nb, output_path)\n"}
+,{"stream_name":"stderr","time":42.40732458,"data":"  File \"/usr/local/lib/python3.12/dist-packages/papermill/execute.py\", line 251, in raise_for_execution_errors\n"}
+,{"stream_name":"stderr","time":42.407545419,"data":"    raise error\n"}
+,{"stream_name":"stderr","time":42.407673641,"data":"papermill.exceptions.PapermillExecutionError: \n"}
+,{"stream_name":"stderr","time":42.407681198,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":42.40768506,"data":"Exception encountered at \"In [5]\":\n"}
+,{"stream_name":"stderr","time":42.407695083,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":42.407698804,"data":"CalledProcessError                        Traceback (most recent call last)\n"}
+,{"stream_name":"stderr","time":42.407712898,"data":"/tmp/ipykernel_24/2293027132.py in \u003ccell line: 0\u003e()\n"}
+,{"stream_name":"stderr","time":42.407715809,"data":"----\u003e 1 set_env(\n"}
+,{"stream_name":"stderr","time":42.407718264,"data":"      2     input_archive= '/kaggle/input/notebooks/andreasbis/aimo-3-utils/wheels.tar.gz', # '/kaggle/input/notebooks/elinaakhundzhanova/aimo-3-utils-my/wheels.tar.gz',\n"}
+,{"stream_name":"stderr","time":42.407721036,"data":"      3     temp_dir='/kaggle/tmp/setup'\n"}
+,{"stream_name":"stderr","time":42.407723396,"data":"      4 )\n"}
+,{"stream_name":"stderr","time":42.407725646,"data":"\n"}
+,{"stream_name":"stderr","time":42.407727852,"data":"/tmp/ipykernel_24/2552686198.py in set_env(input_archive, temp_dir)\n"}
+,{"stream_name":"stderr","time":42.407730302,"data":"      4         os.makedirs(temp_dir, exist_ok=True)\n"}
+,{"stream_name":"stderr","time":42.407733223,"data":"      5 \n"}
+,{"stream_name":"stderr","time":42.407738153,"data":"----\u003e 6         subprocess.run(['tar', '-xzf', input_archive, '-C', temp_dir], check=True)\n"}
+,{"stream_name":"stderr","time":42.407741894,"data":"      7 \n"}
+,{"stream_name":"stderr","time":42.407746029,"data":"      8     subprocess.run([\n"}
+,{"stream_name":"stderr","time":42.407749874,"data":"\n"}
+,{"stream_name":"stderr","time":42.407753823,"data":"/usr/lib/python3.12/subprocess.py in run(input, capture_output, timeout, check, *popenargs, **kwargs)\n"}
+,{"stream_name":"stderr","time":42.407757674,"data":"    569         retcode = process.poll()\n"}
+,{"stream_name":"stderr","time":42.407761828,"data":"    570         if check and retcode:\n"}
+,{"stream_name":"stderr","time":42.407765605,"data":"--\u003e 571             raise CalledProcessError(retcode, process.args,\n"}
+,{"stream_name":"stderr","time":42.407769258,"data":"    572                                      output=stdout, stderr=stderr)\n"}
+,{"stream_name":"stderr","time":42.407772795,"data":"    573     return CompletedProcess(process.args, retcode, stdout, stderr)\n"}
+,{"stream_name":"stderr","time":42.407776379,"data":"\n"}
+,{"stream_name":"stderr","time":42.407779725,"data":"CalledProcessError: Command '['tar', '-xzf', '/kaggle/input/notebooks/andreasbis/aimo-3-utils/wheels.tar.gz', '-C', '/kaggle/tmp/setup']' returned non-zero exit status 2.\n"}
+,{"stream_name":"stderr","time":42.407793475,"data":"\n"}
+,{"stream_name":"stderr","time":44.463020776,"data":"/usr/local/lib/python3.12/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":44.463050127,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":44.598908823,"data":"/usr/local/lib/python3.12/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":44.598935844,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":45.162220084,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":45.462819831,"data":"[NbConvertApp] Writing 97915 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":47.726464777,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":48.675611948,"data":"[NbConvertApp] Writing 487099 bytes to __results__.html\n"}
+]
