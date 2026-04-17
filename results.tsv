@@ -1,0 +1,54 @@
+commit	tasks	memory_gb	time	status	description
+a19eb28	4	74.0	2498.7	discard	diversified attempt prompt families and raised early_stop to 5
+fa9a09f	4	74.0	3253.2	discard	strengthened assumption-audit prompt for ambiguous conventions
+3c53723	5	74.0	3162.4	keep	preferred cleaner verified answer clusters over zero-python-majority guesses
+ac1be8c	4	74.0	2552.2	discard	added a global leading-zero convention reminder for digit-placement tasks
+c896e64	4	74.0	3332.9	discard	added targeted ambiguity notes for digit-grid and line-concurrency wording
+48bfa15	5	74.0	3080.0	discard	added a deterministic digit-grid fallback solver
+d0ecef1	5	74.0	3267.1	discard	required verified consensus before early stop cancels remaining attempts
+f69b4ac	4	74.0	2839.3	discard	added a per-attempt temperature ladder across the 8 solver attempts
+0e62036	5	74.0	3377.9	discard	required one verification turn before accepting zero-python finals
+8457d27	5	74.0	3612.4	discard	demanded a second falsification check before finals with fewer than two Python calls
+001cbfe	4	74.0	3897.3	discard	replaced the last two standard attempts with challenger passes against first-wave leaders
+13b0601	4	74.0	3492.8	discard	increased plain sampling breadth from 8 to 10 attempts and raised early_stop to 5
+ebacc23	5	74.0	3557.6	discard	rewarded clean verified votes directly and penalized zero-python votes in selector scoring
+2d80db6	6	74.0	3133.9	keep	retried invalid non-integer finals instead of ending the attempt immediately; later confirmed as the stable baseline at 42/50 on the closed test
+87b73db	5	74.0	3025.9	discard	retried answer-like analysis conclusions by asking for a boxed final
+ed2f6d1	4	74.0	2830.9	discard	added a timeout-specific recovery prompt after Python execution timed out
+e49e8ac	5	74.0	3019.9	discard	preferred steadier error-free alternatives when the winner had mixed error support
+3aaa597	5	74.0	2894.9	discard	preferred lower-entropy clean challengers against mixed shallow/errorful winners
+172e798	4	74.0	3313.9	discard	let attempts finish one assistant turn after Python output before early stop could cancel them
+4ac0c5a	4	74.0	3316.4	discard	added a tool-prompt rule to verify counting formulas on small brute-force cases before extrapolating
+671a1c0	5	74.0	3123.9	discard	clipped oversized Python outputs before feeding them back into the conversation
+7b627e3	4	74.0	2712.0	discard	made the selector use short answer-like integers harvested from Python outputs
+2fb4fbb	5	74.0	2981.5	discard	recovered additive targets like m+n and m+n+p from prose conclusions
+447f4e2	4	74.0	3402.6	discard	added a low-temperature verifier to arbitrate between close top answer clusters
+285df5e	5	74.0	4102.8	discard	added ambiguity-triggered adjudicator attempts for close top answer clusters
+abbab3f	4	74.0	3195.8	discard	added an ambiguity-recovery retry when attempts described the statement as unclear or malformed
+1ff4d46	5	74.0	2946.3	discard	preferred unflagged answer clusters when the current winner looked ambiguity-tainted
+bc8fa2e	4	74.0	3350.9	discard	increased Python execution timeout from 6 seconds to 8 seconds
+bfc3c68	4	74.0	3145.6	discard	preferred fully untainted challenger clusters against mixed-support winners
+7166f0c	5	74.0	3147.6	discard	tightened the zero-python selector override to require a stronger average-confidence challenger
+09a3028	4	74.0	3000.2	discard	retried self-contradictory boxed finals when recent reasoning conflicted with rounding or a competing computed count
+332d3b9	4	74.0	3271.9	discard	gave contradiction and invalid-final repair prompts a short runway before early stop could cancel the attempt
+0763117	4	74.0	nan	discard	smoothed the zero-python selector penalty; structured outputs scored 4/11 while the notebook log in outputs was mixed and not used
+c6573ed	5	74.0	3275.1	discard	recovered blank counting conclusions only when a clean attempt's assistant text and integer-only tool output agreed
+b1d46ff	5	74.0	3297.0	discard	ignored answers from attempts with more than 9 Python errors so pathologically noisy runs could not dominate selection
+e3f4b90	6	74.0	2969.0	discard	zero-python penalty tied the open set at 6/11 but later dropped to 37/50 on the closed test, below the stable 2d80db6 baseline
+ac67e5f	3	74.0	3504.6	discard	added two low-consensus extra attempts for singleton-cluster problems when enough time remained per problem
+045aa2e	5	74.0	3472.4	discard	added a guarded singleton-cluster fallback to a much shorter Python-backed alternative when the entropy winner was already errorful
+6e9f7dc	4	74.0	3180.1	discard	replaced forced domain-skill injection with on-demand LOAD_SKILL requests, but the model never requested a skill and the hard tasks stayed in the same wrong-answer families
+e391ebb	4	74.0	3592.4	discard	added hard-coded domain skills to the two branch-compare specialist attempts, but they still failed to generate new correct answers and regressed solved tasks like rectangles
+3823292	6	74.0	3051.3	discard	forced the two specialist attempts to stop after their first reply and perform an explicit branch audit before continuing; this restored the open set to 6/11 but only matched the stable baseline and differed mainly by another wrong tournament family
+1f4b03d	5	74.0	3321.2	discard	blocked specialist attempts from finalizing on their first response before the forced branch audit, but this only regressed log-equation and geometry without fixing line, grid, or tournament
+f1b855e	3	74.0	3123.2	discard	preloaded exact combinatorics helpers in every sandbox and advertised them globally, but the helpers were barely used and the added prompt mass caused a hard regression
+1ddf805	3	74.0	3095.9	discard	removed the global helper catalog and switched to targeted mid-attempt helper hints, which did increase helper calls on the intended tasks but overfired across all 8 attempts and still caused a hard regression
+d5201fc	3	74.0	3196.7	discard	limited helper guidance to the last two specialist attempts, but the helpers were still almost never used and the specialist attempts usually blanked or stayed in the same wrong families
+ca57c51	6	74.0	2652.1	discard	forced a helper-check followup inside specialist attempts, which activated the intended helpers on clock and line and tied the 2d80db6 open-set score but did not improve the solved-task set
+d01e58c	4	74.0	3113.5	discard	gave helper specialists protected runway after helper use or helper followup, which made the line specialists genuinely active and produced a clean 607 branch, but the broader helper family still regressed overall and only the line task showed real upside
+eca4302	4	74.0	3296.0	discard	narrowed helper specialists to the line-concurrency family and explicitly told them to compare one-each vs k-of-k multiplicity mappings, but both helper specialists still landed on 746 and one of them even computed 607 as its last tool result before ending with a stale implicit 746
+4bb694c	6	74.0	3069.1	discard	forced line-helper specialists to test the missing alternate mapping and recover the latest helper-backed result after both mappings were checked, which finally fixed the line task and tied the open-set best score, but it still only matched the 2d80db6 baseline overall and needs transfer evidence before replacing it
+83b9624	5	74.0	2861.5	discard	extended the ambiguity-specialist control flow to digit-grid tasks, but the grid recovery path failed mechanically on mixed strict/unrestricted helper outputs and the line task regressed back to a one-specialist 607 branch
+1c0bac3	4	74.0	3304.0	discard	fixed some grid ambiguity plumbing, but the new unrestricted-tail scan crashed all 8 grid attempts with a SystemContent text-extraction bug, so the run is only useful as a bug report and not as a clean model-quality signal
+76ad91d	4	74.0	3208.0	discard	hardened the grid recovery path and restored complete traces, but the helper-specialist branch still underperformed badly; the key surviving issue is that unlabeled two-count outputs like `45 21` were still interpreted in the wrong convention order, leaving the grid task at 21 and the whole branch below the stable line
+513a686	4	74.0	3374.3	discard	added two scaling-check specialist attempts for large counting tasks, but they stayed too soft: they explored small cases yet still remained trapped in the same wrong clock, tournament, Norwegian, and grid answer families

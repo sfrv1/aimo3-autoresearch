@@ -27,6 +27,7 @@ What you CANNOT do:
 - Modify result_summary.py. It is read-only. It contains the fixed evaluation, data loading, tokenizer, and training constants (time budget, sequence length, etc).
 - Install new packages or add dependencies. You can only use dependencies that are already in notebook.
 - STRICTLY FORBIDDEN: Add any information about tasks in agents prompt.
+- Tune prompts or code for specific tasks. Think more generally - your code will be tested on a closed set of tasks in the end. If you tune to this specific problems you will fail on close set assessment
 
 The goal is to make a mathematical puzzles solving agent. It needs to solve as many puzzles in test set as possible.
 Constraints:
